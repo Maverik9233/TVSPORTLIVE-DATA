@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T03:42:47Z",
+  "generatedAt": "2026-11-29T12:42:30Z",
   "competitions": [
     {
       "id": "formula_1",
@@ -1016,14 +1016,6 @@
       "name": "FORLÌ",
       "shortName": "FORLÌ",
       "logoUrl": "https://static.flashscore.com/res/image/data/C6R1il6k-plwBfqHG.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_ger3_fortuna_colonia",
-      "name": "Fortuna Colonia",
-      "shortName": "Fortuna Colonia",
-      "logoUrl": "https://static.flashscore.com/res/image/data/KMphsCCN-86lnAaq9.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -2140,14 +2132,6 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_ger3_viktoria_colonia",
-      "name": "Viktoria Colonia",
-      "shortName": "Viktoria Colonia",
-      "logoUrl": "https://static.flashscore.com/res/image/data/KMphsCCN-86lnAaq9.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
       "id": "espn_102",
       "name": "Villarreal",
       "shortName": "Villarreal",
@@ -2222,38 +2206,30 @@
       "awayTeamId": "espn_109",
       "startTime": "2026-11-29T11:30Z",
       "endTime": "2026-11-29T13:30:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_1_bar DE",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_4_ro",
+        "supersport_football",
         "paramount",
+        "bein_sports_1_france",
+        "ziggo_sport",
         "it_dazn_serie_a_11_hd_fiorentina",
         "it_dazn_serie_a_14_hd_udinese"
-      ]
-    },
-    {
-      "id": "espn_401879229",
-      "title": "Everton - Liverpool",
-      "sport": "FOOTBALL",
-      "competitionId": "premier_league",
-      "homeTeamId": "espn_368",
-      "awayTeamId": "espn_364",
-      "startTime": "2026-11-29T12:00Z",
-      "endTime": "2026-11-29T14:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "005_usa_nfl_network",
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
       ]
     },
     {
@@ -2265,10 +2241,10 @@
       "awayTeamId": "espn_347",
       "startTime": "2026-11-29T12:00Z",
       "endTime": "2026-11-29T14:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
       "channels": [
         "paramount"
@@ -2283,11 +2259,11 @@
       "awayTeamId": "espn_serie_c_trento",
       "startTime": "2026-11-29T12:30:00+01:00",
       "endTime": "2026-11-29T14:40:00+01:00",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/zNCymWmC-MiZyhUzt.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/fizrpR5k-l4rv6VQk.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 0,
       "channels": [
         "sky_sport_259"
       ]
@@ -2301,11 +2277,11 @@
       "awayTeamId": "espn_serie_c_inter_under_23",
       "startTime": "2026-11-29T12:30:00+01:00",
       "endTime": "2026-11-29T14:40:00+01:00",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/AajibnRq-t4GQxEM5.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/fLNbBiQq-O8c8nWOb.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_calcio",
         "sky_sport_258",
@@ -2329,13 +2305,14 @@
       "awayTeamId": "espn_serie_c_pineto",
       "startTime": "2026-11-29T12:30:00+01:00",
       "endTime": "2026-11-29T14:40:00+01:00",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://www.seriec.com/storage/app/media/loghi-squadre/Spezia.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/EJIqOF76-88kdtlrt.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "channels": [
         "it_sky_calcio_7_uhd",
+        "sky_sport_4k",
         "de_sky_sport_mix_8k"
       ]
     },
@@ -2498,8 +2475,20 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_2_bar DE",
+        "arena_sport_2_bih",
+        "Arena_Premium_4",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "supersport_football",
         "paramount",
+        "digi_sport_1_ro",
         "cbs_ssports_network",
+        "bein_sports_1_france",
+        "ziggo_sport",
         "it_dazn_serie_a_4_hd_napoli"
       ]
     },
@@ -2853,7 +2842,20 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "it_sky_calcio_1_uhd",
+        "dazn_deutschland",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "Arena_Premium_3",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "supersport_football",
         "paramount",
+        "digi_sport_1_ro",
+        "bein_sports_1_france",
+        "ziggo_sport",
+        "dazn_2",
         "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet",
         "it_dazn_serie_a_5_hd_roma",
         "it_dazn_serie_a_12_hd_monza"
@@ -3085,7 +3087,9 @@
       "channels": [
         "dazn_1_italia",
         "dazn_2_italia",
+        "Arena_Premium_4",
         "fox_soccer_plus",
+        "event_vip_blue_sport_4_live_4k",
         "it_dazn_serie_b_14_pisa"
       ]
     },
@@ -3167,7 +3171,21 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "Arena_Premium_3",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "tnt_sports_1",
+        "supersport_football",
+        "supersport_maximo_1",
         "paramount",
+        "bein_sports_1_france",
+        "ziggo_sport",
+        "dazn_2",
         "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet",
         "it_dazn_serie_a_1_hd_juventus",
         "it_dazn_serie_a_7_hd_como"
@@ -3648,7 +3666,17 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_2_ro",
+        "supersport_football",
+        "supersport_grandstand",
+        "supersport_maximo_1",
         "paramount",
+        "bein_sports_1_france",
+        "ziggo_sport",
         "it_dazn_serie_a_8_hd_atalanta",
         "it_dazn_serie_a_18_hd_lecce"
       ]
@@ -3714,7 +3742,17 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_2_ro",
+        "tnt_sports_1",
+        "supersport_football",
+        "supersport_grandstand",
+        "supersport_maximo_1",
         "paramount",
+        "ziggo_sport",
         "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet",
         "it_dazn_serie_a_3_hd_milan",
         "it_dazn_serie_a_19_hd_cagliari"
@@ -3737,6 +3775,25 @@
       "channels": [
         "espn_us",
         "espn"
+      ]
+    },
+    {
+      "id": "espn_401885391",
+      "title": "Casa Pia - Braga",
+      "sport": "FOOTBALL",
+      "competitionId": "primeira_liga",
+      "homeTeamId": "espn_21581",
+      "awayTeamId": "espn_2994",
+      "startTime": "2026-11-30T20:15Z",
+      "endTime": "2026-11-30T22:15:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "dazn_spain",
+        "bein_sports_1_france"
       ]
     },
     {
