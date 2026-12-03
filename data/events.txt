@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T16:24:28Z",
+  "generatedAt": "2026-12-03T18:25:20Z",
   "competitions": [
+    {
+      "id": "formula_1",
+      "name": "Formula 1",
+      "sport": "FORMULA_1",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 100
+    },
+    {
+      "id": "serie_a",
+      "name": "Serie A",
+      "sport": "FOOTBALL",
+      "country": "Italy",
+      "countryFlagUrl": "https://flagsapi.com/IT/flat/64.png",
+      "logoUrl": "https://flagsapi.com/IT/flat/64.png",
+      "priority": 100
+    },
+    {
+      "id": "serie_b",
+      "name": "Serie B",
+      "sport": "FOOTBALL",
+      "country": "Italy",
+      "countryFlagUrl": "https://flagsapi.com/IT/flat/64.png",
+      "logoUrl": "https://flagsapi.com/IT/flat/64.png",
+      "priority": 95
+    },
     {
       "id": "coppa_italia",
       "name": "Coppa Italia",
@@ -10,6 +37,24 @@
       "countryFlagUrl": "https://flagsapi.com/IT/flat/64.png",
       "logoUrl": "https://flagsapi.com/IT/flat/64.png",
       "priority": 90
+    },
+    {
+      "id": "serie_c",
+      "name": "Serie C",
+      "sport": "FOOTBALL",
+      "country": "Italy",
+      "countryFlagUrl": "https://flagsapi.com/IT/flat/64.png",
+      "logoUrl": "https://flagsapi.com/IT/flat/64.png",
+      "priority": 90
+    },
+    {
+      "id": "bundesliga",
+      "name": "Bundesliga",
+      "sport": "FOOTBALL",
+      "country": "Germany",
+      "countryFlagUrl": "https://flagsapi.com/DE/flat/64.png",
+      "logoUrl": "https://flagsapi.com/DE/flat/64.png",
+      "priority": 85
     },
     {
       "id": "la_liga",
@@ -48,6 +93,15 @@
       "priority": 80
     },
     {
+      "id": "ligue_1",
+      "name": "Ligue 1",
+      "sport": "FOOTBALL",
+      "country": "France",
+      "countryFlagUrl": "https://flagsapi.com/FR/flat/64.png",
+      "logoUrl": "https://flagsapi.com/FR/flat/64.png",
+      "priority": 80
+    },
+    {
       "id": "wta",
       "name": "WTA",
       "sport": "TENNIS",
@@ -57,22 +111,40 @@
       "priority": 80
     },
     {
-      "id": "brasileirao",
-      "name": "Brasileirão",
+      "id": "eredivisie",
+      "name": "Eredivisie",
       "sport": "FOOTBALL",
-      "country": "Brazil",
-      "countryFlagUrl": "https://flagsapi.com/BR/flat/64.png",
-      "logoUrl": "https://flagsapi.com/BR/flat/64.png",
+      "country": "Netherlands",
+      "countryFlagUrl": "https://flagsapi.com/NL/flat/64.png",
+      "logoUrl": "https://flagsapi.com/NL/flat/64.png",
+      "priority": 75
+    },
+    {
+      "id": "primeira_liga",
+      "name": "Primeira Liga",
+      "sport": "FOOTBALL",
+      "country": "Portugal",
+      "countryFlagUrl": "https://flagsapi.com/PT/flat/64.png",
+      "logoUrl": "https://flagsapi.com/PT/flat/64.png",
+      "priority": 75
+    },
+    {
+      "id": "championship",
+      "name": "Championship",
+      "sport": "FOOTBALL",
+      "country": "England",
+      "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
+      "logoUrl": "https://flagsapi.com/GB/flat/64.png",
       "priority": 72
     },
     {
-      "id": "mls",
-      "name": "MLS",
+      "id": "bundesliga_2",
+      "name": "2. Bundesliga",
       "sport": "FOOTBALL",
-      "country": "USA",
-      "countryFlagUrl": "https://flagsapi.com/US/flat/64.png",
-      "logoUrl": "https://flagsapi.com/US/flat/64.png",
-      "priority": 70
+      "country": "Germany",
+      "countryFlagUrl": "https://flagsapi.com/DE/flat/64.png",
+      "logoUrl": "https://flagsapi.com/DE/flat/64.png",
+      "priority": 68
     },
     {
       "id": "liga_mx",
@@ -84,6 +156,15 @@
       "priority": 68
     },
     {
+      "id": "ligue_2",
+      "name": "Ligue 2",
+      "sport": "FOOTBALL",
+      "country": "France",
+      "countryFlagUrl": "https://flagsapi.com/FR/flat/64.png",
+      "logoUrl": "https://flagsapi.com/FR/flat/64.png",
+      "priority": 62
+    },
+    {
       "id": "nbl",
       "name": "NBL",
       "sport": "BASKETBALL",
@@ -91,6 +172,24 @@
       "countryFlagUrl": "https://flagsapi.com/AU/flat/64.png",
       "logoUrl": "https://flagsapi.com/AU/flat/64.png",
       "priority": 60
+    },
+    {
+      "id": "bundesliga_3",
+      "name": "3. Liga",
+      "sport": "FOOTBALL",
+      "country": "Germany",
+      "countryFlagUrl": "https://flagsapi.com/DE/flat/64.png",
+      "logoUrl": "https://flagsapi.com/DE/flat/64.png",
+      "priority": 55
+    },
+    {
+      "id": "eerste_divisie",
+      "name": "Eerste Divisie",
+      "sport": "FOOTBALL",
+      "country": "Netherlands",
+      "countryFlagUrl": "https://flagsapi.com/NL/flat/64.png",
+      "logoUrl": "https://flagsapi.com/NL/flat/64.png",
+      "priority": 55
     },
     {
       "id": "uefa_u19",
@@ -102,12 +201,12 @@
       "priority": 50
     },
     {
-      "id": "liga_betplay",
-      "name": "Liga BetPlay",
+      "id": "liga_1_peru",
+      "name": "Liga 1 Perú",
       "sport": "FOOTBALL",
-      "country": "Colombia",
-      "countryFlagUrl": "https://flagsapi.com/CO/flat/64.png",
-      "logoUrl": "https://flagsapi.com/CO/flat/64.png",
+      "country": "Peru",
+      "countryFlagUrl": "https://flagsapi.com/PE/flat/64.png",
+      "logoUrl": "https://flagsapi.com/PE/flat/64.png",
       "priority": 50
     },
     {
@@ -138,6 +237,15 @@
       "priority": 50
     },
     {
+      "id": "russian_premier",
+      "name": "Premier Liga Russia",
+      "sport": "FOOTBALL",
+      "country": "Russia",
+      "countryFlagUrl": "https://flagsapi.com/RU/flat/64.png",
+      "logoUrl": "https://flagsapi.com/RU/flat/64.png",
+      "priority": 50
+    },
+    {
       "id": "saudi_pro_league",
       "name": "Saudi Pro League",
       "sport": "FOOTBALL",
@@ -147,24 +255,34 @@
       "priority": 50
     },
     {
-      "id": "scottish_premiership",
-      "name": "Scottish Premiership",
+      "id": "scottish_championship",
+      "name": "Scottish Championship",
       "sport": "FOOTBALL",
       "country": "Scotland",
       "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
       "logoUrl": "https://flagsapi.com/GB/flat/64.png",
       "priority": 50
+    },
+    {
+      "id": "super_lig",
+      "name": "Süper Lig",
+      "sport": "FOOTBALL",
+      "country": "Turkey",
+      "countryFlagUrl": "https://flagsapi.com/TR/flat/64.png",
+      "logoUrl": "https://flagsapi.com/TR/flat/64.png",
+      "priority": 50
+    },
+    {
+      "id": "national_league",
+      "name": "National League",
+      "sport": "FOOTBALL",
+      "country": "England",
+      "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
+      "logoUrl": "https://flagsapi.com/GB/flat/64.png",
+      "priority": 48
     }
   ],
   "teams": [
-    {
-      "id": "espn_263",
-      "name": "Aberdeen",
-      "shortName": "Aberdeen",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
     {
       "id": "espn_21833",
       "name": "Abha",
@@ -174,10 +292,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_349",
-      "name": "AFC Bournemouth",
-      "shortName": "Bournemouth",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+      "id": "espn_8346",
+      "name": "Al Ahli",
+      "shortName": "Al Ahli",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -198,10 +316,58 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_21446",
+      "name": "Al Faisaly",
+      "shortName": "Al Faisaly",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_929",
       "name": "Al Hilal",
       "shortName": "Al Hilal",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_2276",
+      "name": "Al Ittihad",
+      "shortName": "Al Ittihad",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_21829",
+      "name": "Al Khaleej",
+      "shortName": "Al Khaleej",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_22028",
+      "name": "Al Kholood",
+      "shortName": "Al Kholood",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_817",
+      "name": "Al Nassr",
+      "shortName": "Al Nassr",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_22022",
+      "name": "Al Qadsiah",
+      "shortName": "Al Qadsiah",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -222,26 +388,74 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_359",
-      "name": "Arsenal",
-      "shortName": "Arsenal",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "id": "espn_96",
+      "name": "Alavés",
+      "shortName": "Alavés",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_362",
-      "name": "Aston Villa",
-      "shortName": "Aston Villa",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+      "id": "espn_5291",
+      "name": "Almere City",
+      "shortName": "Almere City",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5291.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_3458",
-      "name": "Athletico-PR",
-      "shortName": "Athletico-PR",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
+      "id": "espn_25",
+      "name": "Anaheim Ducks",
+      "shortName": "Ducks",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_dvyVxUam_h",
+      "name": "Andreescu B.",
+      "shortName": "Andreescu B.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/IRnv2ckC-0Y4Mdm9h.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_4xIfKBzo_h",
+      "name": "Andreescu B./Kovacevic A.",
+      "shortName": "Andreescu B./Kovacevic A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/IRnv2ckC-0Y4Mdm9h.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_2ud2GPpm_a",
+      "name": "Andreescu S. A./Constantin A.",
+      "shortName": "Andreescu S. A./Constantin A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/bH6bkrU0-fRA2Ias6.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_18066",
+      "name": "Annecy",
+      "shortName": "Annecy",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_2506",
+      "name": "Arminia Bielefeld",
+      "shortName": "Bielefeld",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2506.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_104",
+      "name": "AS Roma",
+      "shortName": "AS Roma",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -254,42 +468,18 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_1068",
-      "name": "Atlético Madrid",
-      "shortName": "Atlético",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+      "id": "espn_serie_c_audace_cerignola",
+      "name": "AUDACE CERIGNOLA",
+      "shortName": "AUDACE CERIGNOLA",
+      "logoUrl": "https://static.flashscore.com/res/image/data/I7vyAriC-QLHjJNgD.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_5264",
-      "name": "Atlético Nacional",
-      "shortName": "Atl. Nacional",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_7632",
-      "name": "Atlético-MG",
-      "shortName": "Atlético-MG",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_9967",
-      "name": "Bahia",
-      "shortName": "Bahia",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_83",
-      "name": "Barcelona",
-      "shortName": "Barcelona",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+      "id": "espn_132",
+      "name": "Bayern Munich",
+      "shortName": "Bayern",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -310,34 +500,18 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_nqrPetO9_a",
-      "name": "Berrettini J.",
-      "shortName": "Berrettini J.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/vHgxrDlC-OECaq0hS.png",
+      "id": "espn_107",
+      "name": "Bologna",
+      "shortName": "Bologna",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_6086",
-      "name": "Botafogo",
-      "shortName": "Botafogo",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_337",
-      "name": "Brentford",
-      "shortName": "Brentford",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_331",
-      "name": "Brighton & Hove Albion",
-      "shortName": "Brighton",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "id": "espn_7869",
+      "name": "Boulogne",
+      "shortName": "Boulogne",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7869.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -366,42 +540,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_256",
-      "name": "Celtic",
-      "shortName": "Celtic",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_9318",
-      "name": "Chapecoense",
-      "shortName": "Chapecoense",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9318.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_21300",
-      "name": "Charlotte FC",
-      "shortName": "Charlotte",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_363",
-      "name": "Chelsea",
-      "shortName": "Chelsea",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_SG2nSwU0_a",
-      "name": "Chiarello K.",
-      "shortName": "Chiarello K.",
-      "logoUrl": null,
+      "id": "espn_7656",
+      "name": "Caykur Rizespor",
+      "shortName": "Caykur Rizespor",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -414,18 +556,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_182",
-      "name": "Chicago Fire FC",
-      "shortName": "Chicago",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_5",
-      "name": "Cleveland Cavaliers",
-      "shortName": "Cavaliers",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "id": "espn_3171",
+      "name": "Clermont Foot",
+      "shortName": "Clermont Foot",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -446,79 +580,15 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_183",
-      "name": "Columbus Crew",
-      "shortName": "Columbus",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
+      "id": "espn_6",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_2572",
-      "name": "Como",
-      "shortName": "Como",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_874",
-      "name": "Corinthians",
-      "shortName": "Corinthians",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_3456",
-      "name": "Coritiba",
-      "shortName": "Coritiba",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_4050",
-      "name": "Cremonese",
-      "shortName": "Cremonese",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_218",
-      "name": "Cruz Azul",
-      "shortName": "Cruz Azul",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_2022",
-      "name": "Cruzeiro",
-      "shortName": "Cruzeiro",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2022.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_384",
-      "name": "Crystal Palace",
-      "shortName": "C Palace",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_9",
-      "name": "Dallas Stars",
-      "shortName": "Stars",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_4YcctQfl_h",
+      "id": "espn_diretta_rkSTGxUh_h",
       "name": "Diallo G.",
       "shortName": "Diallo G.",
       "logoUrl": "https://static.flashscore.com/res/image/data/ncyP6s7k-EmRkRARb.png",
@@ -534,58 +604,66 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_261",
-      "name": "Dundee",
-      "shortName": "Dundee",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+      "id": "espn_3170",
+      "name": "Dijon FCO",
+      "shortName": "Dijon FCO",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3170.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_264",
-      "name": "Dundee United",
-      "shortName": "Dundee Utd",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+      "id": "espn_ger3_duisburg",
+      "name": "Duisburg",
+      "shortName": "Duisburg",
+      "logoUrl": null,
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_6",
-      "name": "Edmonton Oilers",
-      "shortName": "Oilers",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png",
+      "id": "espn_7017",
+      "name": "Dynamo Dresden",
+      "shortName": "D Dresden",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7017.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_368",
-      "name": "Everton",
-      "shortName": "Everton",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "id": "espn_22300",
+      "name": "Dynamo Makhachkala",
+      "shortName": "D Makhachkala",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22300.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_254",
-      "name": "Falkirk",
-      "shortName": "Falkirk",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+      "id": "espn_123",
+      "name": "Energie Cottbus",
+      "shortName": "Cottbus",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/123.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_18267",
-      "name": "FC Cincinnati",
-      "shortName": "Cincinnati",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
+      "id": "espn_88",
+      "name": "Espanyol",
+      "shortName": "Espanyol",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_185",
-      "name": "FC Dallas",
-      "shortName": "Dallas",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/185.png",
+      "id": "espn_4426",
+      "name": "FC Dordrecht",
+      "shortName": "Dordrecht",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4426.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_145",
+      "name": "FC Groningen",
+      "shortName": "FC Groningen",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -598,23 +676,15 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_819",
-      "name": "Flamengo",
-      "shortName": "Flamengo",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
+      "id": "espn_diretta_xSk5ZHs4_h",
+      "name": "Fernandez L./Kovacevic A.",
+      "shortName": "Fernandez L./Kovacevic A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/ATkDeukC-tjuCBoTQ.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_3445",
-      "name": "Fluminense",
-      "shortName": "Fluminense",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_vVMJvh2n_a",
+      "id": "espn_diretta_0fG2iTEt_a",
       "name": "Fritz T.",
       "shortName": "Fritz T.",
       "logoUrl": "https://static.flashscore.com/res/image/data/nNp7KtAN-8AMTtzu5.png",
@@ -622,7 +692,7 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_4YcctQfl_a",
+      "id": "espn_diretta_rkSTGxUh_a",
       "name": "Fritz T.",
       "shortName": "Fritz T.",
       "logoUrl": "https://static.flashscore.com/res/image/data/nNp7KtAN-8AMTtzu5.png",
@@ -638,10 +708,18 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_6273",
-      "name": "Grêmio",
-      "shortName": "Grêmio",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
+      "id": "espn_432",
+      "name": "Galatasaray",
+      "shortName": "Galatasaray",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_6994",
+      "name": "Grenoble",
+      "shortName": "Grenoble",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6994.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -654,6 +732,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_171",
+      "name": "Guingamp",
+      "shortName": "Guingamp",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/171.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_diretta_6LfUUdJc_a",
       "name": "Haddorff T./Maes S.",
       "shortName": "Haddorff T./Maes S.",
@@ -662,66 +748,18 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_262",
-      "name": "Heart of Midlothian",
-      "shortName": "Hearts",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+      "id": "espn_3775",
+      "name": "Helmond Sport",
+      "shortName": "Helmond Spor",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_258",
-      "name": "Hibernian",
-      "shortName": "Hibernian",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_6077",
-      "name": "Houston Dynamo FC",
-      "shortName": "Houston",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6077.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_306",
-      "name": "Hull City",
-      "shortName": "Hull",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_2690",
-      "name": "Independiente Medellín",
-      "shortName": "Ind. Medellín",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_5488",
-      "name": "Independiente Santa Fe",
-      "shortName": "Santa Fe",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_20232",
-      "name": "Inter Miami CF",
-      "shortName": "Miami",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_1936",
-      "name": "Internacional",
-      "shortName": "Internacional",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
+      "id": "espn_diretta_bH68d6wf_h",
+      "name": "Hsu A./Iankovskaia A.",
+      "shortName": "Hsu A./Iankovskaia A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/Cdl1wmlC-2Po1weGr.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -758,10 +796,18 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_8SufOWH5_h",
-      "name": "Jovic I.",
-      "shortName": "Jovic I.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/S2cK4m7k-tjoxv74H.png",
+      "id": "espn_18748",
+      "name": "Jong AZ",
+      "shortName": "Jong AZ",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18748.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_18278",
+      "name": "Jong FC Utrecht",
+      "shortName": "Jong Utrecht",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18278.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -774,50 +820,26 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_260",
-      "name": "Kilmarnock",
-      "shortName": "Kilmarnock",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+      "id": "espn_diretta_0fG2iTEt_h",
+      "name": "Kovacevic A.",
+      "shortName": "Kovacevic A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/YethBL86-GGXaEedO.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_12",
-      "name": "LA Clippers",
-      "shortName": "Clippers",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "id": "espn_3850",
+      "name": "Krylia Sovetov",
+      "shortName": "Krylia",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3850.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_18966",
-      "name": "LAFC",
-      "shortName": "LAFC",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_vVMJvh2n_h",
-      "name": "Lee J. A.",
-      "shortName": "Lee J. A.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/za5lBx8k-APXHXKws.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_357",
-      "name": "Leeds United",
-      "shortName": "Leeds",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_364",
-      "name": "Liverpool",
-      "shortName": "Liverpool",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "id": "espn_diretta_UcjctZVb_a",
+      "name": "Lavazza V./Otegui J. B.",
+      "shortName": "Lavazza V./Otegui J. B.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/4OnmutCN-8WFSabPm.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -830,6 +852,22 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_259",
+      "name": "Livingston",
+      "shortName": "Livingston",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_serie_c_livorno",
+      "name": "LIVORNO",
+      "shortName": "LIVORNO",
+      "logoUrl": "https://static.flashscore.com/res/image/data/tWjmx9AN-llQAuQgM.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_8",
       "name": "Los Angeles Kings",
       "shortName": "Kings",
@@ -838,26 +876,50 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_382",
-      "name": "Manchester City",
-      "shortName": "Man City",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+      "id": "espn_serie_c_lumezzane",
+      "name": "LUMEZZANE",
+      "shortName": "LUMEZZANE",
+      "logoUrl": "https://static.flashscore.com/res/image/data/bZZj3WBN-x4BBSEWp.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_360",
-      "name": "Manchester United",
-      "shortName": "Man Utd",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "id": "espn_ger3_mannheim",
+      "name": "Mannheim",
+      "shortName": "Mannheim",
+      "logoUrl": null,
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_SG2nSwU0_h",
-      "name": "Medvedeva M.",
-      "shortName": "Medvedeva M.",
+      "id": "espn_552",
+      "name": "Maritimo",
+      "shortName": "Maritimo",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_bH68d6wf_a",
+      "name": "Medvedeva M./Utkina El.",
+      "shortName": "Medvedeva M./Utkina El.",
       "logoUrl": "https://static.flashscore.com/res/image/data/IskqU8jT-QoTvaN45.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_5",
+      "name": "Melbourne United",
+      "shortName": "United",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nbl/500/mel.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_177",
+      "name": "Metz",
+      "shortName": "Metz",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/177.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -870,42 +932,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_nwg4u3M7_a",
-      "name": "Michalik R./Wagner A.",
-      "shortName": "Michalik R./Wagner A.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/ttYmsggT-W0RvCPbq.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_15",
-      "name": "Milwaukee Bucks",
-      "shortName": "Bucks",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_16",
-      "name": "Minnesota Timberwolves",
-      "shortName": "Timberwolves",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
       "id": "espn_30",
       "name": "Minnesota Wild",
       "shortName": "Wild",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_9169",
-      "name": "Mirassol",
-      "shortName": "Mirassol",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -918,18 +948,26 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_10",
-      "name": "Montreal Canadiens",
-      "shortName": "Canadiens",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
+      "id": "espn_274",
+      "name": "Montpellier",
+      "shortName": "Montpellier",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_266",
-      "name": "Motherwell",
-      "shortName": "Motherwell",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+      "id": "espn_3730",
+      "name": "MVV Maastricht",
+      "shortName": "Maastricht",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3730.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_165",
+      "name": "Nantes",
+      "shortName": "Nantes",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -942,18 +980,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_18986",
-      "name": "Nashville SC",
-      "shortName": "Nashville",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18986.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_189",
-      "name": "New England Revolution",
-      "shortName": "New England",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+      "id": "espn_130899",
+      "name": "Neom SC",
+      "shortName": "Neom SC",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -966,6 +996,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_12",
+      "name": "New York Islanders",
+      "shortName": "Islanders",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_13",
       "name": "New York Rangers",
       "shortName": "Rangers",
@@ -974,58 +1012,26 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_361",
-      "name": "Newcastle United",
-      "shortName": "Newcastle",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "id": "espn_diretta_0QpfBrC5_h",
+      "name": "Noguchi S.",
+      "shortName": "Noguchi S.",
+      "logoUrl": null,
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_393",
-      "name": "Nottingham Forest",
-      "shortName": "Nottm Forest",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+      "id": "espn_160",
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_25",
-      "name": "Oklahoma City Thunder",
-      "shortName": "Thunder",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_2919",
-      "name": "Once Caldas",
-      "shortName": "Once Caldas",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_2029",
-      "name": "Palmeiras",
-      "shortName": "Palmeiras",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_OInAKlHU_h",
-      "name": "Paul T.",
-      "shortName": "Paul T.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/8vGNRdkC-pQ0ElVBe.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_8SufOWH5_a",
-      "name": "Pegula J.",
-      "shortName": "Pegula J.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
+      "id": "espn_10678",
+      "name": "Pau",
+      "shortName": "Pau",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1033,6 +1039,30 @@
       "id": "espn_diretta_tdpxlHdc_a",
       "name": "Pegula J.",
       "shortName": "Pegula J.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_dvyVxUam_a",
+      "name": "Pegula J.",
+      "shortName": "Pegula J.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_xSk5ZHs4_a",
+      "name": "Pegula J./Tiafoe F.",
+      "shortName": "Pegula J./Tiafoe F.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_4xIfKBzo_a",
+      "name": "Pegula J./Tiafoe F.",
+      "shortName": "Pegula J./Tiafoe F.",
       "logoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
       "country": null,
       "countryFlagUrl": null
@@ -1046,14 +1076,6 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_nqrPetO9_h",
-      "name": "Pereira T.",
-      "shortName": "Pereira T.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/WhZ0PtB6-2BxtFqht.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
       "id": "espn_2683",
       "name": "Peñarol",
       "shortName": "Peñarol",
@@ -1062,74 +1084,50 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_10739",
-      "name": "Philadelphia Union",
-      "shortName": "Philadelphia",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
+      "id": "espn_20",
+      "name": "Philadelphia 76ers",
+      "shortName": "76ers",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_9723",
-      "name": "Portland Timbers",
-      "shortName": "Portland",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9723.png",
+      "id": "espn_3956",
+      "name": "Pisa",
+      "shortName": "Pisa",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_22",
-      "name": "Portland Trail Blazers",
-      "shortName": "Trail Blazers",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+      "id": "espn_serie_c_pro_vercelli",
+      "name": "PRO VERCELLI",
+      "shortName": "PRO VERCELLI",
+      "logoUrl": "https://static.flashscore.com/res/image/data/j1qsBwjC-AyUdrJUN.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_257",
-      "name": "Rangers",
-      "shortName": "Rangers",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+      "id": "espn_249",
+      "name": "Raith Rovers",
+      "shortName": "Raith",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_86",
-      "name": "Real Madrid",
-      "shortName": "Real Madrid",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "id": "espn_155",
+      "name": "RKC Waalwijk",
+      "shortName": "RKC Waalwijk",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/155.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_4771",
-      "name": "Real Salt Lake",
-      "shortName": "Salt Lake",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4771.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_89",
-      "name": "Real Sociedad",
-      "shortName": "Real Sociedad",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_6079",
-      "name": "Red Bull Bragantino",
-      "shortName": "Bragantino",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_4936",
-      "name": "Remo",
-      "shortName": "Remo",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4936.png",
+      "id": "espn_2734",
+      "name": "Sampdoria",
+      "shortName": "Sampdoria",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1142,26 +1140,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_191",
-      "name": "San Jose Earthquakes",
-      "shortName": "San Jose",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
       "id": "espn_18",
       "name": "San Jose Sharks",
       "shortName": "Sharks",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_2674",
-      "name": "Santos",
-      "shortName": "Santos",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1174,6 +1156,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_3307",
+      "name": "SC Paderborn 07",
+      "shortName": "Paderborn",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_124292",
       "name": "Seattle Kraken",
       "shortName": "Kraken",
@@ -1182,7 +1172,31 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_nwg4u3M7_h",
+      "id": "espn_398",
+      "name": "Sheffield United",
+      "shortName": "Sheffield Utd",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_272",
+      "name": "Sochaux",
+      "shortName": "Sochaux",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_serie_c_sorrento",
+      "name": "SORRENTO",
+      "shortName": "SORRENTO",
+      "logoUrl": "https://static.flashscore.com/res/image/data/EPleEMmC-xd98DIgi.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_UcjctZVb_h",
       "name": "Spadola A./Vavassori M.",
       "shortName": "Spadola A./Vavassori M.",
       "logoUrl": "https://static.flashscore.com/res/image/data/480JTFle-p4D85lD2.png",
@@ -1190,18 +1204,26 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_267",
-      "name": "St Johnstone",
-      "shortName": "St Johnstone",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+      "id": "espn_diretta_2ud2GPpm_h",
+      "name": "Spadola A./Vavassori M.",
+      "shortName": "Spadola A./Vavassori M.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/480JTFle-p4D85lD2.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_250",
-      "name": "St Mirren",
-      "shortName": "St Mirren",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+      "id": "espn_10318",
+      "name": "Sport Huancayo",
+      "shortName": "Huancayo",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10318.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_2250",
+      "name": "Sporting CP",
+      "shortName": "Sporting",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1214,50 +1236,34 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_21812",
-      "name": "St. Louis CITY SC",
-      "shortName": "St. Louis",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
+      "id": "espn_3266",
+      "name": "Stade Laval",
+      "shortName": "Stade Laval",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3266.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_366",
-      "name": "Sunderland",
-      "shortName": "Sunderland",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "id": "espn_9",
+      "name": "Sydney Kings",
+      "shortName": "Kings",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nbl/500/syd.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_2026",
-      "name": "São Paulo",
-      "shortName": "São Paulo",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
+      "id": "espn_3735",
+      "name": "Telstar",
+      "shortName": "Telstar",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_20",
-      "name": "Tampa Bay Lightning",
-      "shortName": "Lightning",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_OInAKlHU_a",
-      "name": "Tiafoe F.",
-      "shortName": "Tiafoe F.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/h6Dy1HkC-AJjcvBgm.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_223",
-      "name": "Toluca",
-      "shortName": "Toluca",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png",
+      "id": "espn_3728",
+      "name": "TOP Oss",
+      "shortName": "TOP Oss",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3728.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1278,7 +1284,23 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_179",
+      "name": "Toulouse",
+      "shortName": "Toulouse",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_diretta_08uNPDYj_a",
+      "name": "Trevisan F.",
+      "shortName": "Trevisan F.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/ryL9f0Sq-hhye1xZd.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_0QpfBrC5_a",
       "name": "Trevisan F.",
       "shortName": "Trevisan F.",
       "logoUrl": "https://static.flashscore.com/res/image/data/ryL9f0Sq-hhye1xZd.png",
@@ -1302,6 +1324,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_2685",
+      "name": "Universitario",
+      "shortName": "Universitario",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_26",
       "name": "Utah Jazz",
       "shortName": "Jazz",
@@ -1318,26 +1348,10 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_9727",
-      "name": "Vancouver Whitecaps",
-      "shortName": "Vancouver",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_3454",
-      "name": "Vasco da Gama",
-      "shortName": "Vasco",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_diretta_SYB93F8c_a",
-      "name": "Vavassori M.",
-      "shortName": "Vavassori M.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/AibcxxhT-8ISQeFfJ.png",
+      "id": "espn_22",
+      "name": "Vancouver Canucks",
+      "shortName": "Canucks",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1350,10 +1364,34 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_3457",
-      "name": "Vitória",
-      "shortName": "Vitória",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
+      "id": "espn_7013",
+      "name": "VfL Osnabruck",
+      "shortName": "Osnabruck",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7013.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_serie_c_vis_pesaro",
+      "name": "VIS PESARO",
+      "shortName": "VIS PESARO",
+      "logoUrl": "https://static.flashscore.com/res/image/data/nHSB3fCN-2y40txw3.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_154",
+      "name": "Vitesse",
+      "shortName": "Vitesse",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_3731",
+      "name": "VVV-Venlo",
+      "shortName": "VVV Venlo",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3731.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1366,324 +1404,31 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_28",
-      "name": "Winnipeg Jets",
-      "shortName": "Jets",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "id": "espn_3887",
+      "name": "Wealdstone",
+      "shortName": "Wealdstone",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3887.png",
       "country": null,
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_SYB93F8c_h",
-      "name": "Yazdani A.",
-      "shortName": "Yazdani A.",
-      "logoUrl": "https://static.flashscore.com/res/image/data/rFwbVk7k-UV324QbN.png",
+      "id": "espn_371",
+      "name": "West Ham United",
+      "shortName": "West Ham",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_290",
+      "name": "Woking",
+      "shortName": "Woking",
+      "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png",
       "country": null,
       "countryFlagUrl": null
     }
   ],
   "events": [
-    {
-      "id": "diretta_tennis_vVMJvh2n",
-      "title": "Lee J. A. - Fritz T.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_vVMJvh2n_h",
-      "awayTeamId": "espn_diretta_vVMJvh2n_a",
-      "startTime": "2026-12-02T00:15:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/za5lBx8k-APXHXKws.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/nNp7KtAN-8AMTtzu5.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_8SufOWH5",
-      "title": "Jovic I. - Pegula J.",
-      "sport": "TENNIS",
-      "competitionId": "wta",
-      "homeTeamId": "espn_diretta_8SufOWH5_h",
-      "awayTeamId": "espn_diretta_8SufOWH5_a",
-      "startTime": "2026-12-02T01:00:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/S2cK4m7k-tjoxv74H.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_OInAKlHU",
-      "title": "Paul T. - Tiafoe F.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_OInAKlHU_h",
-      "awayTeamId": "espn_diretta_OInAKlHU_a",
-      "startTime": "2026-12-02T02:30:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/8vGNRdkC-pQ0ElVBe.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/h6Dy1HkC-AJjcvBgm.png",
-      "homeScore": 1,
-      "awayScore": 1,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_SYB93F8c",
-      "title": "Yazdani A. - Vavassori M.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_SYB93F8c_h",
-      "awayTeamId": "espn_diretta_SYB93F8c_a",
-      "startTime": "2026-12-02T07:00:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/rFwbVk7k-UV324QbN.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/AibcxxhT-8ISQeFfJ.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_SG2nSwU0",
-      "title": "Medvedeva M. - Chiarello K.",
-      "sport": "TENNIS",
-      "competitionId": "wta",
-      "homeTeamId": "espn_diretta_SG2nSwU0_h",
-      "awayTeamId": "espn_diretta_SG2nSwU0_a",
-      "startTime": "2026-12-02T11:30:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/IskqU8jT-QoTvaN45.png",
-      "awayLogoUrl": null,
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_nqrPetO9",
-      "title": "Pereira T. - Berrettini J.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_nqrPetO9_h",
-      "awayTeamId": "espn_diretta_nqrPetO9_a",
-      "startTime": "2026-12-02T12:30:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/WhZ0PtB6-2BxtFqht.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/vHgxrDlC-OECaq0hS.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_nwg4u3M7",
-      "title": "Spadola A./Vavassori M. - Michalik R./Wagner A.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_nwg4u3M7_h",
-      "awayTeamId": "espn_diretta_nwg4u3M7_a",
-      "startTime": "2026-12-02T13:15:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/480JTFle-p4D85lD2.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/ttYmsggT-W0RvCPbq.png",
-      "homeScore": 2,
-      "awayScore": 2,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "espn_401882698",
-      "title": "Real Sociedad - Real Madrid",
-      "sport": "FOOTBALL",
-      "competitionId": "la_liga",
-      "homeTeamId": "espn_89",
-      "awayTeamId": "espn_86",
-      "startTime": "2026-12-02T18:00Z",
-      "endTime": "2026-12-02T20:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "espn_us",
-        "espn",
-        "espn_2"
-      ]
-    },
-    {
-      "id": "espn_401879219",
-      "title": "Liverpool - Sunderland",
-      "sport": "FOOTBALL",
-      "competitionId": "premier_league",
-      "homeTeamId": "espn_364",
-      "awayTeamId": "espn_366",
-      "startTime": "2026-12-02T19:30Z",
-      "endTime": "2026-12-02T21:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "005_usa_nfl_network",
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
-      ]
-    },
-    {
-      "id": "espn_401878326",
-      "title": "Dundee - Celtic",
-      "sport": "FOOTBALL",
-      "competitionId": "scottish_premiership",
-      "homeTeamId": "espn_261",
-      "awayTeamId": "espn_256",
-      "startTime": "2026-12-02T19:45Z",
-      "endTime": "2026-12-02T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "premiersports1",
-        "paramount",
-        "sport_tv_3",
-        "de_sport_digital_fussball_fhd"
-      ]
-    },
-    {
-      "id": "espn_401878322",
-      "title": "Rangers - Dundee United",
-      "sport": "FOOTBALL",
-      "competitionId": "scottish_premiership",
-      "homeTeamId": "espn_257",
-      "awayTeamId": "espn_264",
-      "startTime": "2026-12-02T19:45Z",
-      "endTime": "2026-12-02T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "uk_rangers_fc_tv_hd"
-      ]
-    },
-    {
-      "id": "espn_401912495",
-      "title": "Como - Cremonese",
-      "sport": "FOOTBALL",
-      "competitionId": "coppa_italia",
-      "homeTeamId": "espn_2572",
-      "awayTeamId": "espn_4050",
-      "startTime": "2026-12-02T20:00Z",
-      "endTime": "2026-12-02T22:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "italia_1",
-        "dazn_2_bar DE",
-        "arena_sport_2_bih",
-        "Arena_Premium_3",
-        "Arena_Premium_4",
-        "dazn_spain",
-        "dazn_france",
-        "exyu_arena_sport_8_hd_hr",
-        "paramount",
-        "ziggo_sport"
-      ]
-    },
-    {
-      "id": "espn_401882700",
-      "title": "Barcelona - Atlético Madrid",
-      "sport": "FOOTBALL",
-      "competitionId": "la_liga",
-      "homeTeamId": "espn_83",
-      "awayTeamId": "espn_1068",
-      "startTime": "2026-12-02T20:30Z",
-      "endTime": "2026-12-02T22:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "espn_us",
-        "espn2_us",
-        "espn",
-        "espn_2"
-      ]
-    },
     {
       "id": "diretta_tennis_tdpxlHdc",
       "title": "Fernandez L. - Pegula J.",
@@ -1693,7 +1438,7 @@
       "awayTeamId": "espn_diretta_tdpxlHdc_a",
       "startTime": "2026-12-03T00:00:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/ATkDeukC-tjuCBoTQ.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
       "homeScore": null,
@@ -1710,405 +1455,16 @@
       ]
     },
     {
-      "id": "espn_401910076",
-      "title": "Detroit Pistons - Memphis Grizzlies",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_8",
-      "awayTeamId": "espn_29",
-      "startTime": "2026-12-03T00:00Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910077",
-      "title": "Philadelphia 76ers - Denver Nuggets",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_20",
-      "awayTeamId": "espn_7",
-      "startTime": "2026-12-03T00:00Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401841338",
-      "title": "Athletico-PR - São Paulo",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_3458",
-      "awayTeamId": "espn_2026",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3458.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "pt_tv_record_fhd"
-      ]
-    },
-    {
-      "id": "espn_401841339",
-      "title": "Bahia - Atlético-MG",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_9967",
-      "awayTeamId": "espn_7632",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9967.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7632.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "Arena_Premium_3"
-      ]
-    },
-    {
-      "id": "espn_401910078",
-      "title": "Boston Celtics - Charlotte Hornets",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_2",
-      "awayTeamId": "espn_30",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T03:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401841341",
-      "title": "Flamengo - Chapecoense",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_819",
-      "awayTeamId": "espn_9318",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/819.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9318.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "el_canal_del_futbol_fhd"
-      ]
-    },
-    {
-      "id": "espn_401841347",
-      "title": "Grêmio - Mirassol",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_6273",
-      "awayTeamId": "espn_9169",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "de_sport_digital_fussball_fhd"
-      ]
-    },
-    {
-      "id": "espn_401892840",
-      "title": "Montreal Canadiens - Tampa Bay Lightning",
-      "sport": "HOCKEY",
-      "competitionId": "nhl",
-      "homeTeamId": "espn_10",
-      "awayTeamId": "espn_20",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "tnt_sports_1",
-        "espn_2",
-        "espn",
-        "tnt_hd"
-      ]
-    },
-    {
-      "id": "espn_401841343",
-      "title": "Palmeiras - Coritiba",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_2029",
-      "awayTeamId": "espn_3456",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3456.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
-      ]
-    },
-    {
-      "id": "espn_401841344",
-      "title": "Red Bull Bragantino - Fluminense",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_6079",
-      "awayTeamId": "espn_3445",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6079.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3445.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "el_canal_del_futbol_fhd"
-      ]
-    },
-    {
-      "id": "espn_401841346",
-      "title": "Santos - Botafogo",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_2674",
-      "awayTeamId": "espn_6086",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2674.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6086.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_2_DE",
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
-      ]
-    },
-    {
-      "id": "espn_401841342",
-      "title": "Vasco da Gama - Vitória",
-      "sport": "FOOTBALL",
-      "competitionId": "brasileirao",
-      "homeTeamId": "espn_3454",
-      "awayTeamId": "espn_3457",
-      "startTime": "2026-12-03T00:30Z",
-      "endTime": "2026-12-03T02:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "it_sky_sport_bar_primevideo_fhd",
-        "el_canal_del_futbol_fhd"
-      ]
-    },
-    {
-      "id": "espn_401910085",
-      "title": "Atlanta Hawks - Indiana Pacers",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_1",
-      "awayTeamId": "espn_11",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910079",
-      "title": "Dallas Mavericks - Orlando Magic",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_6",
-      "awayTeamId": "espn_19",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910080",
-      "title": "Milwaukee Bucks - New York Knicks",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_15",
-      "awayTeamId": "espn_18",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910081",
-      "title": "New Orleans Pelicans - Los Angeles Lakers",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_3",
-      "awayTeamId": "espn_13",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910082",
-      "title": "Oklahoma City Thunder - Brooklyn Nets",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_25",
-      "awayTeamId": "espn_17",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401910088",
-      "title": "San Antonio Spurs - Toronto Raptors",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_24",
-      "awayTeamId": "espn_28",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401892841",
-      "title": "St. Louis Blues - Pittsburgh Penguins",
-      "sport": "HOCKEY",
-      "competitionId": "nhl",
-      "homeTeamId": "espn_19",
-      "awayTeamId": "espn_16",
-      "startTime": "2026-12-03T01:00Z",
-      "endTime": "2026-12-03T04:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "tnt_sports_1",
-        "espn_2",
-        "espn"
-      ]
-    },
-    {
-      "id": "espn_401936042",
-      "title": "Atlético Nacional - Independiente Santa Fe",
-      "sport": "FOOTBALL",
-      "competitionId": "liga_betplay",
-      "homeTeamId": "espn_5264",
-      "awayTeamId": "espn_5488",
-      "startTime": "2026-12-03T01:30Z",
-      "endTime": "2026-12-03T03:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "foxdeportes_us"
-      ]
-    },
-    {
-      "id": "diretta_tennis_4YcctQfl",
-      "title": "Diallo G. - Fritz T.",
+      "id": "diretta_tennis_0fG2iTEt",
+      "title": "Kovacevic A. - Fritz T.",
       "sport": "TENNIS",
       "competitionId": "atp",
-      "homeTeamId": "espn_diretta_4YcctQfl_h",
-      "awayTeamId": "espn_diretta_4YcctQfl_a",
-      "startTime": "2026-12-03T02:00:00Z",
+      "homeTeamId": "espn_diretta_0fG2iTEt_h",
+      "awayTeamId": "espn_diretta_0fG2iTEt_a",
+      "startTime": "2026-12-03T00:00:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/ncyP6s7k-EmRkRARb.png",
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/YethBL86-GGXaEedO.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/nNp7KtAN-8AMTtzu5.png",
       "homeScore": null,
       "awayScore": null,
@@ -2124,81 +1480,94 @@
       ]
     },
     {
-      "id": "espn_401910083",
-      "title": "Phoenix Suns - Sacramento Kings",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_21",
-      "awayTeamId": "espn_23",
-      "startTime": "2026-12-03T02:00Z",
-      "endTime": "2026-12-03T04:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
-      ]
-    },
-    {
-      "id": "espn_401892842",
-      "title": "Utah Mammoth - Winnipeg Jets",
-      "sport": "HOCKEY",
-      "competitionId": "nhl",
-      "homeTeamId": "espn_129764",
-      "awayTeamId": "espn_28",
-      "startTime": "2026-12-03T02:30Z",
-      "endTime": "2026-12-03T05:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+      "id": "diretta_tennis_rkSTGxUh",
+      "title": "Diallo G. - Fritz T.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_rkSTGxUh_h",
+      "awayTeamId": "espn_diretta_rkSTGxUh_a",
+      "startTime": "2026-12-03T00:05:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/ncyP6s7k-EmRkRARb.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/nNp7KtAN-8AMTtzu5.png",
       "homeScore": 0,
       "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
-        "tnt_sports_1",
-        "espn_2",
-        "espn"
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
-      "id": "espn_401910084",
-      "title": "LA Clippers - Minnesota Timberwolves",
-      "sport": "BASKETBALL",
-      "competitionId": "nba",
-      "homeTeamId": "espn_12",
-      "awayTeamId": "espn_16",
-      "startTime": "2026-12-03T03:30Z",
-      "endTime": "2026-12-03T06:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "id": "diretta_tennis_dvyVxUam",
+      "title": "Andreescu B. - Pegula J.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_dvyVxUam_h",
+      "awayTeamId": "espn_diretta_dvyVxUam_a",
+      "startTime": "2026-12-03T00:45:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/IRnv2ckC-0Y4Mdm9h.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
       "homeScore": 0,
       "awayScore": 0,
       "channels": [
         "sky_sport_uno",
-        "sky_sport_basket",
-        "nba_tv_usa"
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
-      "id": "diretta_tennis_UuFYWMGL",
-      "title": "Peniston R. - Tsitsipas Pa.",
+      "id": "diretta_tennis_xSk5ZHs4",
+      "title": "Fernandez L./Kovacevic A. - Pegula J./Tiafoe F.",
       "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_UuFYWMGL_h",
-      "awayTeamId": "espn_diretta_UuFYWMGL_a",
-      "startTime": "2026-12-03T08:00:00Z",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_xSk5ZHs4_h",
+      "awayTeamId": "espn_diretta_xSk5ZHs4_a",
+      "startTime": "2026-12-03T01:00:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/4plywiVH-ziDc2xQt.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/A9L9R8T0-EX6Qfl6M.png",
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/ATkDeukC-tjuCBoTQ.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
       "homeScore": null,
       "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_4xIfKBzo",
+      "title": "Andreescu B./Kovacevic A. - Pegula J./Tiafoe F.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_4xIfKBzo_h",
+      "awayTeamId": "espn_diretta_4xIfKBzo_a",
+      "startTime": "2026-12-03T01:20:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/IRnv2ckC-0Y4Mdm9h.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/WxVr9ERq-nRUkF0Ol.png",
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -2219,65 +1588,70 @@
       "awayTeamId": "espn_diretta_08uNPDYj_a",
       "startTime": "2026-12-03T08:30:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/lljd7MhT-SMwagu3f.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/ryL9f0Sq-hhye1xZd.png",
-      "homeScore": null,
-      "awayScore": null,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "diretta_tennis_6LfUUdJc",
-      "title": "Tsitsipas Pa./Tsitsipas Pe. - Haddorff T./Maes S.",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_diretta_6LfUUdJc_h",
-      "awayTeamId": "espn_diretta_6LfUUdJc_a",
-      "startTime": "2026-12-03T09:00:00Z",
-      "endTime": null,
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/A9L9R8T0-EX6Qfl6M.png",
-      "awayLogoUrl": null,
-      "homeScore": null,
-      "awayScore": null,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
-      "id": "espn_401900867",
-      "title": "Al Hilal - Al Diriyah",
-      "sport": "FOOTBALL",
-      "competitionId": "saudi_pro_league",
-      "homeTeamId": "espn_929",
-      "awayTeamId": "espn_131746",
-      "startTime": "2026-12-03T17:30Z",
-      "endTime": "2026-12-03T19:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
       "homeScore": 0,
       "awayScore": 0,
       "channels": [
-        "foxdeportes_us",
-        "fox_soccer_plus",
-        "fox_sports_mexico"
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_UcjctZVb",
+      "title": "Spadola A./Vavassori M. - Lavazza V./Otegui J. B.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_UcjctZVb_h",
+      "awayTeamId": "espn_diretta_UcjctZVb_a",
+      "startTime": "2026-12-03T11:45:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/480JTFle-p4D85lD2.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/4OnmutCN-8WFSabPm.png",
+      "homeScore": 2,
+      "awayScore": 2,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_bH68d6wf",
+      "title": "Hsu A./Iankovskaia A. - Medvedeva M./Utkina El.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_bH68d6wf_h",
+      "awayTeamId": "espn_diretta_bH68d6wf_a",
+      "startTime": "2026-12-03T16:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/Cdl1wmlC-2Po1weGr.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/IskqU8jT-QoTvaN45.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
@@ -2298,9 +1672,12 @@
         "italia_1",
         "dazn_2_es",
         "dazn_1_bar DE",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
         "dazn_spain",
         "dazn_france",
         "paramount",
+        "ziggo_sport",
         "dazn_2"
       ]
     },
@@ -2622,6 +1999,540 @@
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
+        "tnt_sports_1",
+        "espn_2",
+        "espn"
+      ]
+    },
+    {
+      "id": "diretta_tennis_0QpfBrC5",
+      "title": "Noguchi S. - Trevisan F.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_0QpfBrC5_h",
+      "awayTeamId": "espn_diretta_0QpfBrC5_a",
+      "startTime": "2026-12-04T07:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/ryL9f0Sq-hhye1xZd.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_UuFYWMGL",
+      "title": "Peniston R. - Tsitsipas Pa.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_UuFYWMGL_h",
+      "awayTeamId": "espn_diretta_UuFYWMGL_a",
+      "startTime": "2026-12-04T09:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/4plywiVH-ziDc2xQt.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/A9L9R8T0-EX6Qfl6M.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_2ud2GPpm",
+      "title": "Spadola A./Vavassori M. - Andreescu S. A./Constantin A.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_2ud2GPpm_h",
+      "awayTeamId": "espn_diretta_2ud2GPpm_a",
+      "startTime": "2026-12-04T09:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/480JTFle-p4D85lD2.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/bH6bkrU0-fRA2Ias6.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "f1_401839143_FP1",
+      "title": "Etihad Airways Abu Dhabi Grand Prix - Free Practice 1",
+      "sport": "FORMULA_1",
+      "competitionId": "formula_1",
+      "homeTeamId": null,
+      "awayTeamId": null,
+      "startTime": "2026-12-04T09:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": null,
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "tv8_5",
+        "sky_sports_football_uk",
+        "sky_sport_f1",
+        "fifa_plus",
+        "sky_sports_f1_uk",
+        "dazn_F1_es",
+        "bein_sports_1_france",
+        "dazn_spain",
+        "sky_sport_f1_de",
+        "supersport_motorsport",
+        "sky_sport_bundesliga_1",
+        "sky_sport_bundesliga_2",
+        "dazn_laliga",
+        "uk_vip_utv_ireland",
+        "f1_f1_tv_race_tracker_feed_fhd",
+        "home"
+      ]
+    },
+    {
+      "id": "diretta_tennis_6LfUUdJc",
+      "title": "Tsitsipas Pa./Tsitsipas Pe. - Haddorff T./Maes S.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_6LfUUdJc_h",
+      "awayTeamId": "espn_diretta_6LfUUdJc_a",
+      "startTime": "2026-12-04T12:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/A9L9R8T0-EX6Qfl6M.png",
+      "awayLogoUrl": null,
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "f1_401839144_FP2",
+      "title": "Etihad Airways Abu Dhabi Grand Prix - Free Practice 2",
+      "sport": "FORMULA_1",
+      "competitionId": "formula_1",
+      "homeTeamId": null,
+      "awayTeamId": null,
+      "startTime": "2026-12-04T13:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": null,
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "tv8_5",
+        "sky_sports_football_uk",
+        "sky_sport_f1",
+        "fifa_plus",
+        "sky_sports_f1_uk",
+        "dazn_F1_es",
+        "bein_sports_1_france",
+        "dazn_spain",
+        "sky_sport_f1_de",
+        "supersport_motorsport",
+        "sky_sport_bundesliga_1",
+        "sky_sport_bundesliga_2",
+        "dazn_laliga",
+        "uk_vip_utv_ireland",
+        "f1_f1_tv_race_tracker_feed_fhd",
+        "home"
+      ]
+    },
+    {
+      "id": "espn_401900869",
+      "title": "Al Ahli - Al Faisaly",
+      "sport": "FOOTBALL",
+      "competitionId": "saudi_pro_league",
+      "homeTeamId": "espn_8346",
+      "awayTeamId": "espn_21446",
+      "startTime": "2026-12-04T15:15Z",
+      "endTime": "2026-12-04T17:15:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "foxdeportes_us"
+      ]
+    },
+    {
+      "id": "espn_401900441",
+      "title": "Al Nassr - Al Qadsiah",
+      "sport": "FOOTBALL",
+      "competitionId": "saudi_pro_league",
+      "homeTeamId": "espn_817",
+      "awayTeamId": "espn_22022",
+      "startTime": "2026-12-04T17:30Z",
+      "endTime": "2026-12-04T19:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "foxdeportes_us",
+        "fox_soccer_plus"
+      ]
+    },
+    {
+      "id": "espn_401876682",
+      "title": "Annecy - Stade Laval",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_2",
+      "homeTeamId": "espn_18066",
+      "awayTeamId": "espn_3266",
+      "startTime": "2026-12-04T19:00Z",
+      "endTime": "2026-12-04T21:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18066.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3266.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401876681",
+      "title": "Boulogne - Pau",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_2",
+      "homeTeamId": "espn_7869",
+      "awayTeamId": "espn_10678",
+      "startTime": "2026-12-04T19:00Z",
+      "endTime": "2026-12-04T21:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7869.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401876680",
+      "title": "Clermont Foot - Metz",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_2",
+      "homeTeamId": "espn_3171",
+      "awayTeamId": "espn_177",
+      "startTime": "2026-12-04T19:00Z",
+      "endTime": "2026-12-04T21:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/177.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401876679",
+      "title": "Dijon FCO - Sochaux",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_2",
+      "homeTeamId": "espn_3170",
+      "awayTeamId": "espn_272",
+      "startTime": "2026-12-04T19:00Z",
+      "endTime": "2026-12-04T21:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3170.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401876677",
+      "title": "Grenoble - Guingamp",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_2",
+      "homeTeamId": "espn_6994",
+      "awayTeamId": "espn_171",
+      "startTime": "2026-12-04T19:00Z",
+      "endTime": "2026-12-04T21:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6994.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/171.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401899511",
+      "title": "Pisa - Sampdoria",
+      "sport": "FOOTBALL",
+      "competitionId": "serie_b",
+      "homeTeamId": "espn_3956",
+      "awayTeamId": "espn_2734",
+      "startTime": "2026-12-04T19:30Z",
+      "endTime": "2026-12-04T21:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "dazn_1_italia",
+        "dazn_2_italia",
+        "event_vip_blue_sport_1_live_4k",
+        "it_dazn_serie_b_14_pisa",
+        "it_dazn_serie_b_17_sampdoria"
+      ]
+    },
+    {
+      "id": "espn_401874984",
+      "title": "Bologna - AS Roma",
+      "sport": "FOOTBALL",
+      "competitionId": "serie_a",
+      "homeTeamId": "espn_107",
+      "awayTeamId": "espn_104",
+      "startTime": "2026-12-04T19:45Z",
+      "endTime": "2026-12-04T21:45:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_calcio",
+        "dazn_1_italia",
+        "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "supersport_football",
+        "supersport_maximo_1",
+        "paramount",
+        "bein_sports_1_france",
+        "it_dazn_serie_a_5_hd_roma",
+        "it_dazn_serie_a_9_hd_bologna"
+      ]
+    },
+    {
+      "id": "espn_401876378",
+      "title": "Toulouse - Paris Saint-Germain",
+      "sport": "FOOTBALL",
+      "competitionId": "ligue_1",
+      "homeTeamId": "espn_179",
+      "awayTeamId": "espn_160",
+      "startTime": "2026-12-04T19:45Z",
+      "endTime": "2026-12-04T21:45:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "bein_sports_1_france"
+      ]
+    },
+    {
+      "id": "espn_401882786",
+      "title": "Alavés - Espanyol",
+      "sport": "FOOTBALL",
+      "competitionId": "la_liga",
+      "homeTeamId": "espn_96",
+      "awayTeamId": "espn_88",
+      "startTime": "2026-12-04T20:00Z",
+      "endTime": "2026-12-04T22:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "espn_us",
+        "espn"
+      ]
+    },
+    {
+      "id": "espn_401880116",
+      "title": "Sheffield United - West Ham United",
+      "sport": "FOOTBALL",
+      "competitionId": "championship",
+      "homeTeamId": "espn_398",
+      "awayTeamId": "espn_371",
+      "startTime": "2026-12-04T20:00Z",
+      "endTime": "2026-12-04T22:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "paramount"
+      ]
+    },
+    {
+      "id": "espn_401909450",
+      "title": "Atlanta Hawks - Philadelphia 76ers",
+      "sport": "BASKETBALL",
+      "competitionId": "nba",
+      "homeTeamId": "espn_1",
+      "awayTeamId": "espn_20",
+      "startTime": "2026-12-05T00:00Z",
+      "endTime": "2026-12-05T02:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_basket",
+        "it_sky_sport_bar_primevideo_fhd",
+        "nba_tv_usa"
+      ]
+    },
+    {
+      "id": "espn_401892855",
+      "title": "New York Islanders - San Jose Sharks",
+      "sport": "HOCKEY",
+      "competitionId": "nhl",
+      "homeTeamId": "espn_12",
+      "awayTeamId": "espn_18",
+      "startTime": "2026-12-05T00:00Z",
+      "endTime": "2026-12-05T03:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "tnt_sports_1",
+        "espn_2",
+        "espn"
+      ]
+    },
+    {
+      "id": "espn_401892856",
+      "title": "St. Louis Blues - Chicago Blackhawks",
+      "sport": "HOCKEY",
+      "competitionId": "nhl",
+      "homeTeamId": "espn_19",
+      "awayTeamId": "espn_4",
+      "startTime": "2026-12-05T01:00Z",
+      "endTime": "2026-12-05T04:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "tnt_sports_1",
+        "espn_2",
+        "espn"
+      ]
+    },
+    {
+      "id": "espn_401892857",
+      "title": "Vancouver Canucks - Buffalo Sabres",
+      "sport": "HOCKEY",
+      "competitionId": "nhl",
+      "homeTeamId": "espn_22",
+      "awayTeamId": "espn_2",
+      "startTime": "2026-12-05T02:00Z",
+      "endTime": "2026-12-05T05:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "tnt_sports_1",
+        "espn_2",
+        "espn"
+      ]
+    },
+    {
+      "id": "espn_401909451",
+      "title": "Dallas Mavericks - San Antonio Spurs",
+      "sport": "BASKETBALL",
+      "competitionId": "nba",
+      "homeTeamId": "espn_6",
+      "awayTeamId": "espn_24",
+      "startTime": "2026-12-05T02:30Z",
+      "endTime": "2026-12-05T05:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_basket",
+        "it_sky_sport_bar_primevideo_fhd",
+        "nba_tv_usa"
+      ]
+    },
+    {
+      "id": "espn_401892858",
+      "title": "Anaheim Ducks - Seattle Kraken",
+      "sport": "HOCKEY",
+      "competitionId": "nhl",
+      "homeTeamId": "espn_25",
+      "awayTeamId": "espn_124292",
+      "startTime": "2026-12-05T03:00Z",
+      "endTime": "2026-12-05T06:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "it_sky_sport_bar_primevideo_fhd",
         "tnt_sports_1",
         "espn_2",
         "espn"
