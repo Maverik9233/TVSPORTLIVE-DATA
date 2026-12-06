@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T00:22:46Z",
+  "generatedAt": "2026-12-06T07:58:46Z",
   "competitions": [
     {
       "id": "formula_1",
@@ -917,6 +917,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_hIdLVZtT_a",
+      "name": "Fernandez L./Shapovalov D.",
+      "shortName": "Fernandez L./Shapovalov D.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/ATkDeukC-tjuCBoTQ.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_109",
       "name": "Fiorentina",
       "shortName": "Fiorentina",
@@ -1265,6 +1273,14 @@
       "name": "Marseille",
       "shortName": "Marseille",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_hIdLVZtT_h",
+      "name": "McNally C./Fritz T.",
+      "shortName": "McNally C./Fritz T.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/hQjLt0DN-nyxp50pq.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -2103,10 +2119,35 @@
       "awayTeamId": "espn_diretta_j9na0onK_a",
       "startTime": "2026-12-06T00:00:00Z",
       "endTime": null,
-      "status": "LIVE",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/hUWkrxkC-vydAhFYf.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/ncyP6s7k-EmRkRARb.png",
       "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_hIdLVZtT",
+      "title": "McNally C./Fritz T. - Fernandez L./Shapovalov D.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_hIdLVZtT_h",
+      "awayTeamId": "espn_diretta_hIdLVZtT_a",
+      "startTime": "2026-12-06T01:00:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/hQjLt0DN-nyxp50pq.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/ATkDeukC-tjuCBoTQ.png",
+      "homeScore": null,
       "awayScore": null,
       "channels": [
         "sky_sport_uno",
@@ -2126,13 +2167,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_KMZDfg43_h",
       "awayTeamId": "espn_diretta_KMZDfg43_a",
-      "startTime": "2026-12-06T01:00:00Z",
+      "startTime": "2026-12-06T01:30:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/IRnv2ckC-0Y4Mdm9h.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/hQjLt0DN-nyxp50pq.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -2176,7 +2217,7 @@
       "competitionId": "atp",
       "homeTeamId": "espn_diretta_hS9LiQSH_h",
       "awayTeamId": "espn_diretta_hS9LiQSH_a",
-      "startTime": "2026-12-06T07:30:00Z",
+      "startTime": "2026-12-06T07:55:00Z",
       "endTime": null,
       "status": "SCHEDULED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/O0By6yne-GlHv4E88.png",
@@ -2213,6 +2254,16 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "supersport_football",
+        "ziggo_sport_extra_2",
+        "bein_sports_1_france",
         "it_dazn_serie_a_10_hd_genoa",
         "it_dazn_serie_a_16_hd_torino"
       ]
@@ -2421,8 +2472,18 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "arena_premium_5_srbija_HD",
+        "supersport_football",
         "paramount",
         "cbs_ssports_network",
+        "ziggo_sport_extra_2",
+        "bein_sports_1_france",
         "it_dazn_serie_a_8_hd_atalanta"
       ]
     },
@@ -2742,8 +2803,24 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "it_sky_calcio_1_uhd",
+        "dazn_deutschland",
+        "dazn_1_bar DE",
         "cbs_golazo",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "Arena_Premium_3",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "supersport_football",
+        "supersport_maximo_1",
         "paramount",
+        "ziggo_sport_extra_2",
+        "bein_sports_1_france",
+        "ziggo_sport",
+        "dazn_2",
         "it_dazn_serie_a_1_hd_juventus",
         "it_dazn_serie_a_14_hd_udinese"
       ]
@@ -2978,7 +3055,21 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_2_bar DE",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_3_ro",
+        "tnt_sports_1",
+        "supersport_football",
+        "supersport_maximo_1",
         "paramount",
+        "ziggo_sport_extra_2",
+        "bein_sports_1_france",
+        "dazn_1",
         "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet",
         "it_dazn_serie_a_3_hd_milan",
         "it_dazn_serie_a_20_hd_parma"
@@ -3183,6 +3274,24 @@
       ]
     },
     {
+      "id": "espn_401937614",
+      "title": "Once Caldas - Independiente Santa Fe",
+      "sport": "FOOTBALL",
+      "competitionId": "liga_betplay",
+      "homeTeamId": "espn_2919",
+      "awayTeamId": "espn_5488",
+      "startTime": "2026-12-06T23:30Z",
+      "endTime": "2026-12-07T01:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "win_sports_hd"
+      ]
+    },
+    {
       "id": "espn_401892874",
       "title": "Chicago Blackhawks - Edmonton Oilers",
       "sport": "HOCKEY",
@@ -3304,7 +3413,8 @@
       "homeScore": 0,
       "awayScore": 0,
       "channels": [
-        "foxdeportes_us"
+        "foxdeportes_us",
+        "tyc_sports"
       ]
     },
     {
@@ -3348,6 +3458,24 @@
         "sky_sport_uno",
         "sky_sport_basket",
         "nba_tv_usa"
+      ]
+    },
+    {
+      "id": "espn_401937010",
+      "title": "Italy U17 - Brazil U17",
+      "sport": "FOOTBALL",
+      "competitionId": "fifa_u17_world",
+      "homeTeamId": "espn_16218",
+      "awayTeamId": "espn_5377",
+      "startTime": "2026-12-07T14:00Z",
+      "endTime": "2026-12-07T16:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "foxsports_2_us"
       ]
     },
     {
@@ -3405,7 +3533,17 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "dazn_deutschland",
+        "dazn_2_bar DE",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "supersport_football",
+        "supersport_maximo_1",
         "paramount",
+        "bein_sports_1_france",
+        "ziggo_sport",
         "it_dazn_serie_a_17_hd_venezia"
       ]
     },
@@ -3451,7 +3589,18 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
+        "it_sky_calcio_1_uhd",
+        "dazn_deutschland",
+        "dazn_2_bar DE",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "supersport_football",
+        "supersport_maximo_1",
         "paramount",
+        "bein_sports_1_france",
         "it_dazn_serie_a_11_hd_fiorentina",
         "it_dazn_serie_a_19_hd_cagliari"
       ]
