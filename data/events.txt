@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T09:30:33Z",
+  "generatedAt": "2026-12-17T16:01:54Z",
   "competitions": [
     {
       "id": "serie_a",
@@ -55,6 +55,24 @@
       "countryFlagUrl": "https://flagsapi.com/US/flat/64.png",
       "logoUrl": "https://flagsapi.com/US/flat/64.png",
       "priority": 85
+    },
+    {
+      "id": "atp",
+      "name": "ATP",
+      "sport": "TENNIS",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 80
+    },
+    {
+      "id": "wta",
+      "name": "WTA",
+      "sport": "TENNIS",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 80
     },
     {
       "id": "eredivisie",
@@ -363,6 +381,30 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_ryJDRJVO_a",
+      "name": "Bencic B.",
+      "shortName": "Bencic B.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_WWcNoNGt_h",
+      "name": "Bergs Z.",
+      "shortName": "Bergs Z.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/h8mj9eBN-reLgjysB.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_CAawruG5_h",
+      "name": "Bergs Z./Ramanathan R.",
+      "shortName": "Bergs Z./Ramanathan R.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/h8mj9eBN-reLgjysB.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_20710",
       "name": "Borac Banja Luka",
       "shortName": "Borac",
@@ -383,6 +425,22 @@
       "name": "Brighton & Hove Albion",
       "shortName": "Brighton",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_WWcNoNGt_a",
+      "name": "Bublik A.",
+      "shortName": "Bublik A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_CAawruG5_a",
+      "name": "Bublik A./Bhambri Y.",
+      "shortName": "Bublik A./Bhambri Y.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1171,6 +1229,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_ryJDRJVO_h",
+      "name": "Shymanovich I.",
+      "shortName": "Shymanovich I.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/MLfdMFlC-nHa9SBeg.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_936",
       "name": "Sint-Truidense",
       "shortName": "Sint-Truidense",
@@ -1325,6 +1391,81 @@
   ],
   "events": [
     {
+      "id": "diretta_tennis_ryJDRJVO",
+      "title": "Shymanovich I. - Bencic B.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_ryJDRJVO_h",
+      "awayTeamId": "espn_diretta_ryJDRJVO_a",
+      "startTime": "2026-12-17T09:40:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/MLfdMFlC-nHa9SBeg.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_WWcNoNGt",
+      "title": "Bergs Z. - Bublik A.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_WWcNoNGt_h",
+      "awayTeamId": "espn_diretta_WWcNoNGt_a",
+      "startTime": "2026-12-17T10:15:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/h8mj9eBN-reLgjysB.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
+      "homeScore": 1,
+      "awayScore": 1,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_CAawruG5",
+      "title": "Bergs Z./Ramanathan R. - Bublik A./Bhambri Y.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_CAawruG5_h",
+      "awayTeamId": "espn_diretta_CAawruG5_a",
+      "startTime": "2026-12-17T11:45:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/h8mj9eBN-reLgjysB.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
       "id": "espn_401900850",
       "title": "Al Hilal - Abha",
       "sport": "FOOTBALL",
@@ -1408,8 +1549,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "paramount",
-        "dazn_1_pt"
+        "paramount"
       ]
     },
     {
@@ -1431,7 +1571,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -1456,6 +1596,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
+        "it_sky_calcio_1_uhd",
         "sky_sport_austria_1",
         "paramount"
       ]
@@ -1479,7 +1620,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -1529,7 +1670,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -1554,6 +1695,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
+        "it_sky_calcio_1_uhd",
         "sky_sport_austria_1",
         "paramount",
         "dazn_1_pt"
@@ -1578,7 +1720,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -1627,6 +1769,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
+        "it_sky_calcio_1_uhd",
         "sky_sport_austria_1",
         "paramount",
         "dazn_1_pt"
@@ -1651,7 +1794,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -1766,7 +1909,7 @@
         "sky_sport_calcio",
         "sky_sport_arena",
         "tv8_5",
-        "sky_sport_austria_1",
+        "it_sky_calcio_1_uhd",
         "claro_sports_hd",
         "paramount",
         "dazn_1_pt"
@@ -2030,7 +2173,20 @@
         "sky_sport_calcio",
         "dazn_1_italia",
         "dazn_2_italia",
-        "paramount"
+        "it_sky_calcio_1_uhd",
+        "dazn_deutschland",
+        "dazn_1_bar DE",
+        "arena_sport_1_hr",
+        "arena_sport_2_bih",
+        "Arena_Premium_3",
+        "dazn_spain",
+        "dazn_france",
+        "dazn_ireland",
+        "digi_sport_2_ro",
+        "supersport_football",
+        "paramount",
+        "ziggo_sport_extra_2",
+        "bein_sports_1_france"
       ]
     },
     {
@@ -2072,6 +2228,7 @@
       "channels": [
         "dazn_1_italia",
         "dazn_2_italia",
+        "exyu_arena_sport_6_hd_hr",
         "it_dazn_serie_b_8_cremonese"
       ]
     },
@@ -2133,17 +2290,7 @@
       "homeScore": null,
       "awayScore": null,
       "channels": [
-        "sky_sport_calcio",
-        "sky_sport_258",
-        "sky_sport_259",
-        "rai_sport",
-        "it_sky_calcio_1_uhd",
-        "it_sky_calcio_2_uhd",
-        "it_sky_calcio_3_uhd",
-        "it_sky_calcio_4_uhd",
-        "it_sky_calcio_5_uhd",
-        "it_sky_calcio_6_uhd",
-        "it_sky_calcio_7_uhd"
+        "sky_sport_4k"
       ]
     },
     {
@@ -2158,34 +2305,6 @@
       "status": "SCHEDULED",
       "homeLogoUrl": "https://www.seriec.com/storage/app/media/loghi-squadre/Grosseto.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/C6R1il6k-plwBfqHG.png",
-      "homeScore": null,
-      "awayScore": null,
-      "channels": [
-        "sky_sport_calcio",
-        "sky_sport_258",
-        "sky_sport_259",
-        "rai_sport",
-        "it_sky_calcio_1_uhd",
-        "it_sky_calcio_2_uhd",
-        "it_sky_calcio_3_uhd",
-        "it_sky_calcio_4_uhd",
-        "it_sky_calcio_5_uhd",
-        "it_sky_calcio_6_uhd",
-        "it_sky_calcio_7_uhd"
-      ]
-    },
-    {
-      "id": "seriec_20261218_2030_monopoli_picerno",
-      "title": "MONOPOLI - PICERNO",
-      "sport": "FOOTBALL",
-      "competitionId": "serie_c",
-      "homeTeamId": "espn_serie_c_monopoli",
-      "awayTeamId": "espn_serie_c_picerno",
-      "startTime": "2026-12-18T20:30:00+01:00",
-      "endTime": "2026-12-18T22:40:00+01:00",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/zHxTiVjC-Sl2pAhM7.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/fLL9crU0-bVwIsq6I.png",
       "homeScore": null,
       "awayScore": null,
       "channels": [
@@ -2242,34 +2361,6 @@
       "status": "SCHEDULED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/zkxijWU0-dhbJNQMo.png",
       "awayLogoUrl": "https://www.seriec.com/storage/app/media/loghi-squadre/ostiamare-trasp-logo.png",
-      "homeScore": null,
-      "awayScore": null,
-      "channels": [
-        "sky_sport_calcio",
-        "sky_sport_258",
-        "sky_sport_259",
-        "rai_sport",
-        "it_sky_calcio_1_uhd",
-        "it_sky_calcio_2_uhd",
-        "it_sky_calcio_3_uhd",
-        "it_sky_calcio_4_uhd",
-        "it_sky_calcio_5_uhd",
-        "it_sky_calcio_6_uhd",
-        "it_sky_calcio_7_uhd"
-      ]
-    },
-    {
-      "id": "seriec_diretta_EgM2JpIF",
-      "title": "Scafatese - Savoia",
-      "sport": "FOOTBALL",
-      "competitionId": "serie_c",
-      "homeTeamId": "espn_serie_c_scafatese",
-      "awayTeamId": "espn_serie_c_savoia",
-      "startTime": "2026-12-18T20:30:00+01:00",
-      "endTime": "2026-12-18T22:40:00+01:00",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://www.seriec.com/storage/app/media/loghi-squadre/girone-c/scafatese-trasp-logo.png",
-      "awayLogoUrl": "https://www.seriec.com/storage/app/media/loghi-squadre/loghi-squadre/girone-c/savoia-trasp-logo.png",
       "homeScore": null,
       "awayScore": null,
       "channels": [
