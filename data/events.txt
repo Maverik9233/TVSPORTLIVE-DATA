@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T04:45:00Z",
+  "generatedAt": "2026-12-19T10:23:11Z",
   "competitions": [
     {
       "id": "serie_a",
@@ -64,6 +64,24 @@
       "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
       "logoUrl": "https://flagsapi.com/GB/flat/64.png",
       "priority": 85
+    },
+    {
+      "id": "atp",
+      "name": "ATP",
+      "sport": "TENNIS",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 80
+    },
+    {
+      "id": "wta",
+      "name": "WTA",
+      "sport": "TENNIS",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 80
     },
     {
       "id": "eredivisie",
@@ -614,6 +632,30 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_W4RFvxSi_a",
+      "name": "Bencic B.",
+      "shortName": "Bencic B.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_vVUNxGd4_a",
+      "name": "Bencic B./Bhambri Y.",
+      "shortName": "Bencic B./Bhambri Y.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_CrTVzfRG_a",
+      "name": "Bencic B./Rajeshwaran Revathi M.",
+      "shortName": "Bencic B./Rajeshwaran Revathi M.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_4059",
       "name": "Benevento",
       "shortName": "Benevento",
@@ -770,6 +812,14 @@
       "name": "Bromley",
       "shortName": "Bromley",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3129.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_pAtwZXeT_a",
+      "name": "Bublik A.",
+      "shortName": "Bublik A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1674,6 +1724,14 @@
       "name": "Heerenveen",
       "shortName": "Heerenveen",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_vVUNxGd4_h",
+      "name": "Heliovaara H./Bhamidipaty S. R.",
+      "shortName": "Heliovaara H./Bhamidipaty S. R.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/vDRLbP86-2L9WrxTR.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -2838,6 +2896,22 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_W4RFvxSi_h",
+      "name": "Seidel E.",
+      "shortName": "Seidel E.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/l6s66gWH-UsQTqd3k.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_CrTVzfRG_h",
+      "name": "Seidel E./Bhamidipaty S. R.",
+      "shortName": "Seidel E./Bhamidipaty S. R.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/l6s66gWH-UsQTqd3k.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_243",
       "name": "Sevilla",
       "shortName": "Sevilla",
@@ -3018,6 +3092,14 @@
       "name": "Sunderland",
       "shortName": "Sunderland",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_pAtwZXeT_h",
+      "name": "Suresh D.",
+      "shortName": "Suresh D.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/tS6atckC-vqICnGZu.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -3487,6 +3569,106 @@
     }
   ],
   "events": [
+    {
+      "id": "diretta_tennis_W4RFvxSi",
+      "title": "Seidel E. - Bencic B.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_W4RFvxSi_h",
+      "awayTeamId": "espn_diretta_W4RFvxSi_a",
+      "startTime": "2026-12-19T09:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/l6s66gWH-UsQTqd3k.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_vVUNxGd4",
+      "title": "Heliovaara H./Bhamidipaty S. R. - Bencic B./Bhambri Y.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_vVUNxGd4_h",
+      "awayTeamId": "espn_diretta_vVUNxGd4_a",
+      "startTime": "2026-12-19T10:15:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/vDRLbP86-2L9WrxTR.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_CrTVzfRG",
+      "title": "Seidel E./Bhamidipaty S. R. - Bencic B./Rajeshwaran Revathi M.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_CrTVzfRG_h",
+      "awayTeamId": "espn_diretta_CrTVzfRG_a",
+      "startTime": "2026-12-19T11:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/l6s66gWH-UsQTqd3k.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/K2yK2ST0-CzsoFbbA.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_pAtwZXeT",
+      "title": "Suresh D. - Bublik A.",
+      "sport": "TENNIS",
+      "competitionId": "atp",
+      "homeTeamId": "espn_diretta_pAtwZXeT_h",
+      "awayTeamId": "espn_diretta_pAtwZXeT_a",
+      "startTime": "2026-12-19T11:45:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/tS6atckC-vqICnGZu.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/U7wU7ESq-p45uyGM1.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
     {
       "id": "espn_401889412",
       "title": "AFC Hornchurch - Harrogate Town",
