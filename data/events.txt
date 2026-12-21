@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T13:22:40Z",
+  "generatedAt": "2026-12-21T21:47:34Z",
   "competitions": [
     {
       "id": "supercoppa_italiana",
@@ -37,6 +37,15 @@
       "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
       "logoUrl": "https://flagsapi.com/GB/flat/64.png",
       "priority": 85
+    },
+    {
+      "id": "wta",
+      "name": "WTA",
+      "sport": "TENNIS",
+      "country": null,
+      "countryFlagUrl": null,
+      "logoUrl": null,
+      "priority": 80
     },
     {
       "id": "primeira_liga",
@@ -168,6 +177,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_S2NXlY8a_h",
+      "name": "Attig S./Houas l.",
+      "shortName": "Attig S./Houas l.",
+      "logoUrl": null,
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_1929",
       "name": "Benfica",
       "shortName": "Benfica",
@@ -196,6 +213,14 @@
       "name": "Brooklyn Nets",
       "shortName": "Nets",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_S2NXlY8a_a",
+      "name": "Brunet-Brady A./Gaillard D.",
+      "shortName": "Brunet-Brady A./Gaillard D.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/Wn8ofToe-bFRlo6i7.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -562,26 +587,6 @@
   ],
   "events": [
     {
-      "id": "espn_401900903",
-      "title": "Al Ittihad - Al Shabab",
-      "sport": "FOOTBALL",
-      "competitionId": "saudi_pro_league",
-      "homeTeamId": "espn_2276",
-      "awayTeamId": "espn_793",
-      "startTime": "2026-12-21T17:00Z",
-      "endTime": "2026-12-21T19:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "foxdeportes_us",
-        "foxsports_2_us",
-        "fox_sports_mexico"
-      ]
-    },
-    {
       "id": "espn_401892978",
       "title": "Toronto Maple Leafs - Washington Capitals",
       "sport": "HOCKEY",
@@ -590,11 +595,11 @@
       "awayTeamId": "espn_23",
       "startTime": "2026-12-21T19:00Z",
       "endTime": "2026-12-21T22:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 3,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -612,11 +617,11 @@
       "awayTeamId": "espn_7320",
       "startTime": "2026-12-21T19:30Z",
       "endTime": "2026-12-21T21:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/131858.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 3,
       "channels": [
         "espn"
       ]
@@ -630,32 +635,13 @@
       "awayTeamId": "espn_244",
       "startTime": "2026-12-21T20:00Z",
       "endTime": "2026-12-21T22:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 2,
+      "awayScore": 1,
       "channels": [
         "espn"
-      ]
-    },
-    {
-      "id": "espn_401879202",
-      "title": "Chelsea - Aston Villa",
-      "sport": "FOOTBALL",
-      "competitionId": "premier_league",
-      "homeTeamId": "espn_363",
-      "awayTeamId": "espn_362",
-      "startTime": "2026-12-21T20:00Z",
-      "endTime": "2026-12-21T22:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "005_usa_nfl_network",
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
       ]
     },
     {
@@ -952,6 +938,31 @@
         "sky_sport_basket",
         "nba_tv_usa",
         "us_nba_league_pass_01_fhd"
+      ]
+    },
+    {
+      "id": "diretta_tennis_S2NXlY8a",
+      "title": "Attig S./Houas l. - Brunet-Brady A./Gaillard D.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_S2NXlY8a_h",
+      "awayTeamId": "espn_diretta_S2NXlY8a_a",
+      "startTime": "2026-12-22T12:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/Wn8ofToe-bFRlo6i7.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
