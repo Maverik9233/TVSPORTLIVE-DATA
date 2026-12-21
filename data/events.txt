@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T05:20:15Z",
+  "generatedAt": "2026-12-21T13:22:40Z",
   "competitions": [
     {
       "id": "supercoppa_italiana",
@@ -37,15 +37,6 @@
       "countryFlagUrl": "https://flagsapi.com/GB/flat/64.png",
       "logoUrl": "https://flagsapi.com/GB/flat/64.png",
       "priority": 85
-    },
-    {
-      "id": "atp",
-      "name": "ATP",
-      "sport": "TENNIS",
-      "country": null,
-      "countryFlagUrl": null,
-      "logoUrl": null,
-      "priority": 80
     },
     {
       "id": "primeira_liga",
@@ -257,14 +248,6 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_tennis_11641",
-      "name": "Darwin Blanch",
-      "shortName": "D. Blanch",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
       "id": "espn_7",
       "name": "Denver Nuggets",
       "shortName": "Nuggets",
@@ -389,14 +372,6 @@
       "name": "Mansfield Town",
       "shortName": "Mansfield",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/304.png",
-      "country": null,
-      "countryFlagUrl": null
-    },
-    {
-      "id": "espn_tennis_11640",
-      "name": "Martin Landaluce",
-      "shortName": "M. Landaluce",
-      "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -586,31 +561,6 @@
     }
   ],
   "events": [
-    {
-      "id": "espn_tennis_atp_187768",
-      "title": "Martin Landaluce - Darwin Blanch",
-      "sport": "TENNIS",
-      "competitionId": "atp",
-      "homeTeamId": "espn_tennis_11640",
-      "awayTeamId": "espn_tennis_11641",
-      "startTime": "2026-12-13T16:10:00Z",
-      "endTime": null,
-      "status": "FINISHED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-      "homeScore": 3,
-      "awayScore": 1,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
     {
       "id": "espn_401900903",
       "title": "Al Ittihad - Al Shabab",
