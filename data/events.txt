@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T17:32:09Z",
+  "generatedAt": "2026-12-22T22:26:40Z",
   "competitions": [
     {
       "id": "supercoppa_italiana",
@@ -173,6 +173,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_jBke9j2n_h",
+      "name": "Collinson J.",
+      "shortName": "Collinson J.",
+      "logoUrl": null,
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_6",
       "name": "Dallas Mavericks",
       "shortName": "Mavericks",
@@ -249,6 +257,14 @@
       "name": "Inverness Caledonian Thistle",
       "shortName": "Inverness CT",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_jBke9j2n_a",
+      "name": "Jialin T.",
+      "shortName": "Jialin T.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/UyL7fV5k-YaxwIxrO.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -480,33 +496,13 @@
       "awayTeamId": "espn_112",
       "startTime": "2026-12-22T20:00Z",
       "endTime": "2026-12-22T22:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 1,
+      "awayScore": 2,
       "channels": [
-        "paramount",
-        "cbs_ssports_network"
-      ]
-    },
-    {
-      "id": "espn_401885358",
-      "title": "Sporting CP - Estoril",
-      "sport": "FOOTBALL",
-      "competitionId": "primeira_liga",
-      "homeTeamId": "espn_2250",
-      "awayTeamId": "espn_12216",
-      "startTime": "2026-12-22T20:45Z",
-      "endTime": "2026-12-22T22:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "bein_sports_1_france",
-        "claro_sports_hd"
+        "paramount"
       ]
     },
     {
@@ -793,6 +789,31 @@
         "sky_sport_uno",
         "sky_sport_basket",
         "nba_tv_usa"
+      ]
+    },
+    {
+      "id": "diretta_tennis_jBke9j2n",
+      "title": "Collinson J. - Jialin T.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_jBke9j2n_h",
+      "awayTeamId": "espn_diretta_jBke9j2n_a",
+      "startTime": "2026-12-23T11:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/UyL7fV5k-YaxwIxrO.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
