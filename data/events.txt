@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T08:02:42Z",
+  "generatedAt": "2026-12-25T15:41:21Z",
   "competitions": [
     {
       "id": "serie_b",
@@ -182,6 +182,14 @@
       "name": "Altrincham",
       "shortName": "Altrincham",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/633.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_hxaDBvHq_h",
+      "name": "Andreeva M.",
+      "shortName": "Andreeva M.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/rRZxZsRq-xE40e4KN.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1282,6 +1290,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_hxaDBvHq_a",
+      "name": "Swiatek I.",
+      "shortName": "Swiatek I.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/dvwRt5jT-tOt4Rhy2.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_341",
       "name": "Swindon Town",
       "shortName": "Swindon",
@@ -1507,13 +1523,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_80oZpo3N_h",
       "awayTeamId": "espn_diretta_80oZpo3N_a",
-      "startTime": "2026-12-25T09:30:00Z",
+      "startTime": "2026-12-25T09:50:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/dvwRt5jT-tOt4Rhy2.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/nLTqTYA6-0fhNJLOt.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1656,6 +1672,50 @@
       ]
     },
     {
+      "id": "diretta_tennis_hxaDBvHq",
+      "title": "Andreeva M. - Swiatek I.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_hxaDBvHq_h",
+      "awayTeamId": "espn_diretta_hxaDBvHq_a",
+      "startTime": "2026-12-26T09:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/rRZxZsRq-xE40e4KN.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/dvwRt5jT-tOt4Rhy2.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "espn_401889135",
+      "title": "Aldershot Town - Woking",
+      "sport": "FOOTBALL",
+      "competitionId": "national_league",
+      "homeTeamId": "espn_632",
+      "awayTeamId": "espn_290",
+      "startTime": "2026-12-26T12:30Z",
+      "endTime": "2026-12-26T14:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/632.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "dazn_1_italia",
+        "dazn_deutschland"
+      ]
+    },
+    {
       "id": "espn_401878737",
       "title": "Aston Villa - Leeds United",
       "sport": "FOOTBALL",
@@ -1690,25 +1750,6 @@
       "awayScore": 0,
       "channels": [
         "paramount"
-      ]
-    },
-    {
-      "id": "espn_401889132",
-      "title": "Eastleigh - Worthing",
-      "sport": "FOOTBALL",
-      "competitionId": "national_league",
-      "homeTeamId": "espn_3897",
-      "awayTeamId": "espn_128663",
-      "startTime": "2026-12-26T12:30Z",
-      "endTime": "2026-12-26T14:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3897.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/128663.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "dazn_1_italia",
-        "dazn_deutschland"
       ]
     },
     {
