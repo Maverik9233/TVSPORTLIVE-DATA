@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:30:12Z",
+  "generatedAt": "2026-12-25T08:02:42Z",
   "competitions": [
     {
       "id": "serie_b",
@@ -1090,7 +1090,23 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_25mYnCoC_h",
+      "name": "Rybakina E.",
+      "shortName": "Rybakina E.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/f57yCpiT-2wyL104C.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_diretta_vqx5uPQp_h",
+      "name": "Sabalenka A.",
+      "shortName": "Sabalenka A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/Uot6mqRq-I9HZAz1R.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_25mYnCoC_a",
       "name": "Sabalenka A.",
       "shortName": "Sabalenka A.",
       "logoUrl": "https://static.flashscore.com/res/image/data/Uot6mqRq-I9HZAz1R.png",
@@ -1466,13 +1482,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_vqx5uPQp_h",
       "awayTeamId": "espn_diretta_vqx5uPQp_a",
-      "startTime": "2026-12-25T05:00:00Z",
+      "startTime": "2026-12-25T05:15:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/Uot6mqRq-I9HZAz1R.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/naegY9me-YgRjYWBf.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1615,22 +1631,28 @@
       ]
     },
     {
-      "id": "espn_401889135",
-      "title": "Aldershot Town - Woking",
-      "sport": "FOOTBALL",
-      "competitionId": "national_league",
-      "homeTeamId": "espn_632",
-      "awayTeamId": "espn_290",
-      "startTime": "2026-12-26T12:30Z",
-      "endTime": "2026-12-26T14:30:00Z",
+      "id": "diretta_tennis_25mYnCoC",
+      "title": "Rybakina E. - Sabalenka A.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_25mYnCoC_h",
+      "awayTeamId": "espn_diretta_25mYnCoC_a",
+      "startTime": "2026-12-26T05:00:00Z",
+      "endTime": null,
       "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/632.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/f57yCpiT-2wyL104C.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/Uot6mqRq-I9HZAz1R.png",
+      "homeScore": null,
+      "awayScore": null,
       "channels": [
-        "dazn_1_italia",
-        "dazn_deutschland"
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
@@ -1668,6 +1690,25 @@
       "awayScore": 0,
       "channels": [
         "paramount"
+      ]
+    },
+    {
+      "id": "espn_401889132",
+      "title": "Eastleigh - Worthing",
+      "sport": "FOOTBALL",
+      "competitionId": "national_league",
+      "homeTeamId": "espn_3897",
+      "awayTeamId": "espn_128663",
+      "startTime": "2026-12-26T12:30Z",
+      "endTime": "2026-12-26T14:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3897.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/128663.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "dazn_1_italia",
+        "dazn_deutschland"
       ]
     },
     {
