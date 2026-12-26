@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T01:00:43Z",
+  "generatedAt": "2026-12-26T07:12:45Z",
   "competitions": [
     {
       "id": "serie_b",
@@ -1885,13 +1885,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_25mYnCoC_h",
       "awayTeamId": "espn_diretta_25mYnCoC_a",
-      "startTime": "2026-12-26T05:00:00Z",
+      "startTime": "2026-12-26T05:20:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/f57yCpiT-2wyL104C.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/Uot6mqRq-I9HZAz1R.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1929,25 +1929,6 @@
       ]
     },
     {
-      "id": "espn_401889135",
-      "title": "Aldershot Town - Woking",
-      "sport": "FOOTBALL",
-      "competitionId": "national_league",
-      "homeTeamId": "espn_632",
-      "awayTeamId": "espn_290",
-      "startTime": "2026-12-26T12:30Z",
-      "endTime": "2026-12-26T14:30:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/632.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "dazn_1_italia",
-        "dazn_deutschland"
-      ]
-    },
-    {
       "id": "espn_401878737",
       "title": "Aston Villa - Leeds United",
       "sport": "FOOTBALL",
@@ -1982,6 +1963,25 @@
       "awayScore": 0,
       "channels": [
         "paramount"
+      ]
+    },
+    {
+      "id": "espn_401889132",
+      "title": "Eastleigh - Worthing",
+      "sport": "FOOTBALL",
+      "competitionId": "national_league",
+      "homeTeamId": "espn_3897",
+      "awayTeamId": "espn_128663",
+      "startTime": "2026-12-26T12:30Z",
+      "endTime": "2026-12-26T14:30:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3897.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/128663.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "dazn_1_italia",
+        "dazn_deutschland"
       ]
     },
     {
@@ -2866,8 +2866,6 @@
       "channels": [
         "dazn_1_italia",
         "dazn_2_italia",
-        "arena_sport_2_bih",
-        "event_vip_blue_sport_1_live_4k",
         "it_dazn_serie_b_12_modena",
         "it_dazn_serie_b_13_palermo"
       ]
@@ -3044,9 +3042,7 @@
       "channels": [
         "dazn_1_italia",
         "dazn_2_italia",
-        "arena_sport_2_bih",
         "fox_soccer_plus",
-        "event_vip_blue_sport_2_live_4k",
         "it_dazn_serie_b_5_cesena",
         "it_dazn_serie_b_14_pisa"
       ]
@@ -3249,9 +3245,7 @@
       "channels": [
         "dazn_1_italia",
         "dazn_2_italia",
-        "arena_sport_2_bih",
         "fox_soccer_plus",
-        "event_vip_blue_sport_3_live_4k",
         "it_dazn_serie_b_17_sampdoria"
       ]
     },
