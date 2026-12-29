@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T16:01:42Z",
+  "generatedAt": "2026-12-29T22:12:16Z",
   "competitions": [
     {
       "id": "nba",
@@ -329,6 +329,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_xt3nYkeA_h",
+      "name": "Brunet-Brady A./Cora-Bruneton C.",
+      "shortName": "Brunet-Brady A./Cora-Bruneton C.",
+      "logoUrl": null,
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_379",
       "name": "Burnley",
       "shortName": "Burnley",
@@ -629,6 +637,14 @@
       "name": "Grimsby Town",
       "shortName": "Grimsby",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_xt3nYkeA_a",
+      "name": "Han J./Mandelikova K.",
+      "shortName": "Han J./Mandelikova K.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/OG36CJle-tfkdeYNA.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -1397,11 +1413,11 @@
       "awayTeamId": "espn_diretta_ngwLDqXN_a",
       "startTime": "2026-12-29T13:30:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": null,
       "awayLogoUrl": null,
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1411,208 +1427,6 @@
         "supertennis_plus_3",
         "supertennis_plus_4",
         "supertennis"
-      ]
-    },
-    {
-      "id": "espn_401879675",
-      "title": "Burnley - Lincoln City",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_379",
-      "awayTeamId": "espn_314",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount"
-      ]
-    },
-    {
-      "id": "espn_401879673",
-      "title": "Middlesbrough - Bolton Wanderers",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_369",
-      "awayTeamId": "espn_358",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount"
-      ]
-    },
-    {
-      "id": "espn_401879672",
-      "title": "Millwall - Portsmouth",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_391",
-      "awayTeamId": "espn_385",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "arena_sport_1_hr"
-      ]
-    },
-    {
-      "id": "espn_401879669",
-      "title": "Swansea City - Queens Park Rangers",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_318",
-      "awayTeamId": "espn_334",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount"
-      ]
-    },
-    {
-      "id": "espn_401879668",
-      "title": "Watford - Wolverhampton Wanderers",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_395",
-      "awayTeamId": "espn_380",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount"
-      ]
-    },
-    {
-      "id": "espn_401889116",
-      "title": "Wealdstone - Eastleigh",
-      "sport": "FOOTBALL",
-      "competitionId": "national_league",
-      "homeTeamId": "espn_3887",
-      "awayTeamId": "espn_3897",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3887.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3897.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "dazn_1_italia",
-        "dazn_deutschland"
-      ]
-    },
-    {
-      "id": "espn_401879667",
-      "title": "West Bromwich Albion - Preston North End",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_383",
-      "awayTeamId": "espn_394",
-      "startTime": "2026-12-29T19:45Z",
-      "endTime": "2026-12-29T21:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "nova"
-      ]
-    },
-    {
-      "id": "espn_401879677",
-      "title": "Birmingham City - Cardiff City",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_392",
-      "awayTeamId": "espn_347",
-      "startTime": "2026-12-29T20:00Z",
-      "endTime": "2026-12-29T22:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount",
-        "cbs_ssports_network"
-      ]
-    },
-    {
-      "id": "espn_401879192",
-      "title": "Everton - Manchester City",
-      "sport": "FOOTBALL",
-      "competitionId": "premier_league",
-      "homeTeamId": "espn_368",
-      "awayTeamId": "espn_382",
-      "startTime": "2026-12-29T20:15Z",
-      "endTime": "2026-12-29T22:15:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "005_usa_nfl_network",
-        "event_en_k_ge_vs_servette_chenois_feminin_16_45_cet"
-      ]
-    },
-    {
-      "id": "espn_401879670",
-      "title": "Southampton - West Ham United",
-      "sport": "FOOTBALL",
-      "competitionId": "championship",
-      "homeTeamId": "espn_376",
-      "awayTeamId": "espn_371",
-      "startTime": "2026-12-29T20:15Z",
-      "endTime": "2026-12-29T22:15:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "paramount",
-        "espn"
-      ]
-    },
-    {
-      "id": "espn_401885350",
-      "title": "Benfica - Sporting CP",
-      "sport": "FOOTBALL",
-      "competitionId": "primeira_liga",
-      "homeTeamId": "espn_1929",
-      "awayTeamId": "espn_2250",
-      "startTime": "2026-12-29T20:45Z",
-      "endTime": "2026-12-29T22:45:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "bein_sports_1_france"
       ]
     },
     {
@@ -2050,6 +1864,31 @@
       ]
     },
     {
+      "id": "diretta_tennis_xt3nYkeA",
+      "title": "Brunet-Brady A./Cora-Bruneton C. - Han J./Mandelikova K.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_xt3nYkeA_h",
+      "awayTeamId": "espn_diretta_xt3nYkeA_a",
+      "startTime": "2026-12-30T13:00:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": null,
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/OG36CJle-tfkdeYNA.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
       "id": "diretta_tennis_MVNc2Ev8",
       "title": "Alcaraz C. - Zverev A.",
       "sport": "TENNIS",
@@ -2115,7 +1954,7 @@
       "awayScore": 0,
       "channels": [
         "premiersports1",
-        "Arena_Premium_4",
+        "cbs_golazo",
         "paramount",
         "de_sport_digital_fussball_fhd"
       ]
