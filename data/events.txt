@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T10:00:36Z",
+  "generatedAt": "2026-12-30T17:39:14Z",
   "competitions": [
     {
       "id": "nba",
@@ -190,6 +190,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_vLarjYvC_a",
+      "name": "Bhopal A./Collinson J.",
+      "shortName": "Bhopal A./Collinson J.",
+      "logoUrl": null,
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_2",
       "name": "Boston Celtics",
       "shortName": "Celtics",
@@ -322,6 +330,14 @@
       "name": "Dundee United",
       "shortName": "Dundee Utd",
       "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_vLarjYvC_h",
+      "name": "El Sayed A./Kumru A.",
+      "shortName": "El Sayed A./Kumru A.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/6us28pBN-trV5pV9a.png",
       "country": null,
       "countryFlagUrl": null
     },
@@ -678,13 +694,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_xt3nYkeA_h",
       "awayTeamId": "espn_diretta_xt3nYkeA_a",
-      "startTime": "2026-12-30T13:00:00Z",
+      "startTime": "2026-12-30T13:45:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": null,
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/OG36CJle-tfkdeYNA.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -703,13 +719,13 @@
       "competitionId": "atp",
       "homeTeamId": "espn_diretta_MVNc2Ev8_h",
       "awayTeamId": "espn_diretta_MVNc2Ev8_a",
-      "startTime": "2026-12-30T16:30:00Z",
+      "startTime": "2026-12-30T17:00:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/WIUhxKlC-KjZlrI8i.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/lU8NIJlC-2DqYxEbl.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1020,6 +1036,31 @@
         "tnt_sports_1",
         "espn_2",
         "espn"
+      ]
+    },
+    {
+      "id": "diretta_tennis_vLarjYvC",
+      "title": "El Sayed A./Kumru A. - Bhopal A./Collinson J.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_vLarjYvC_h",
+      "awayTeamId": "espn_diretta_vLarjYvC_a",
+      "startTime": "2026-12-31T13:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/6us28pBN-trV5pV9a.png",
+      "awayLogoUrl": null,
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
