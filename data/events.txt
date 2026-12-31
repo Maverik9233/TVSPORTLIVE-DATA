@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T11:37:47Z",
+  "generatedAt": "2026-12-31T19:03:13Z",
   "competitions": [
     {
       "id": "nba",
@@ -1089,11 +1089,11 @@
       "awayTeamId": "espn_diretta_vLarjYvC_a",
       "startTime": "2026-12-31T13:30:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/6us28pBN-trV5pV9a.png",
       "awayLogoUrl": null,
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -1106,44 +1106,6 @@
       ]
     },
     {
-      "id": "espn_401900842",
-      "title": "Al Kholood - Al Hazem",
-      "sport": "FOOTBALL",
-      "competitionId": "saudi_pro_league",
-      "homeTeamId": "espn_22028",
-      "awayTeamId": "espn_21964",
-      "startTime": "2026-12-31T15:10Z",
-      "endTime": "2026-12-31T17:10:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "dazn_france"
-      ]
-    },
-    {
-      "id": "espn_401900843",
-      "title": "Al Ittihad - Al Taawoun",
-      "sport": "FOOTBALL",
-      "competitionId": "saudi_pro_league",
-      "homeTeamId": "espn_2276",
-      "awayTeamId": "espn_18459",
-      "startTime": "2026-12-31T17:00Z",
-      "endTime": "2026-12-31T19:00:00Z",
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-      "homeScore": 0,
-      "awayScore": 0,
-      "channels": [
-        "foxdeportes_us",
-        "fox_soccer_plus",
-        "fox_sports_mexico"
-      ]
-    },
-    {
       "id": "espn_401910226",
       "title": "Charlotte Hornets - San Antonio Spurs",
       "sport": "BASKETBALL",
@@ -1152,11 +1114,11 @@
       "awayTeamId": "espn_24",
       "startTime": "2026-12-31T18:00Z",
       "endTime": "2026-12-31T20:30:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
       "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-      "homeScore": 0,
-      "awayScore": 0,
+      "homeScore": 47,
+      "awayScore": 42,
       "channels": [
         "sky_sport_uno",
         "sky_sport_basket",
@@ -1769,6 +1731,25 @@
         "sportitalia",
         "de_sport_digital_fussball_fhd",
         "sport_klub_1"
+      ]
+    },
+    {
+      "id": "espn_401880676",
+      "title": "Accrington Stanley - Shrewsbury Town",
+      "sport": "FOOTBALL",
+      "competitionId": "league_two",
+      "homeTeamId": "espn_2731",
+      "awayTeamId": "espn_302",
+      "startTime": "2027-01-01T15:00Z",
+      "endTime": "2027-01-01T17:00:00Z",
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
+      "awayLogoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
+      "homeScore": 0,
+      "awayScore": 0,
+      "channels": [
+        "arena_sport_2_bih",
+        "paramount"
       ]
     },
     {
