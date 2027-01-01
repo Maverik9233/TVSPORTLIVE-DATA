@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T00:23:01Z",
+  "generatedAt": "2027-01-01T07:28:11Z",
   "competitions": [
     {
       "id": "serie_a",
@@ -611,6 +611,14 @@
     },
     {
       "id": "espn_diretta_rXnbkfCT_a",
+      "name": "Bronzetti L.",
+      "shortName": "Bronzetti L.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/txC5egle-OYUtp1Wm.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
+      "id": "espn_diretta_hQGZW9p3_a",
       "name": "Bronzetti L.",
       "shortName": "Bronzetti L.",
       "logoUrl": "https://static.flashscore.com/res/image/data/txC5egle-OYUtp1Wm.png",
@@ -1274,9 +1282,9 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_hxBNBHbl_a",
-      "name": "Kulambayeva Z./Popko D.",
-      "shortName": "Kulambayeva Z./Popko D.",
+      "id": "espn_diretta_06KVEpr1_a",
+      "name": "Kulambayeva Z./Shevchenko A.",
+      "shortName": "Kulambayeva Z./Shevchenko A.",
       "logoUrl": "https://static.flashscore.com/res/image/data/pEh1zUjC-StIfzY0L.png",
       "country": null,
       "countryFlagUrl": null
@@ -2130,6 +2138,14 @@
       "countryFlagUrl": null
     },
     {
+      "id": "espn_diretta_hQGZW9p3_h",
+      "name": "Sramkova R.",
+      "shortName": "Sramkova R.",
+      "logoUrl": "https://static.flashscore.com/res/image/data/t8YRvB86-65vlX0C3.png",
+      "country": null,
+      "countryFlagUrl": null
+    },
+    {
       "id": "espn_267",
       "name": "St Johnstone",
       "shortName": "St Johnstone",
@@ -2338,7 +2354,7 @@
       "countryFlagUrl": null
     },
     {
-      "id": "espn_diretta_hxBNBHbl_h",
+      "id": "espn_diretta_06KVEpr1_h",
       "name": "Vekic D./Pavic M.",
       "shortName": "Vekic D./Pavic M.",
       "logoUrl": "https://static.flashscore.com/res/image/data/MNJeXeT0-pjtuTgw6.png",
@@ -2452,44 +2468,19 @@
   ],
   "events": [
     {
-      "id": "diretta_tennis_rXnbkfCT",
-      "title": "Kokkinis T. - Bronzetti L.",
-      "sport": "TENNIS",
-      "competitionId": "wta",
-      "homeTeamId": "espn_diretta_rXnbkfCT_h",
-      "awayTeamId": "espn_diretta_rXnbkfCT_a",
-      "startTime": "2027-01-01T01:30:00Z",
-      "endTime": null,
-      "status": "SCHEDULED",
-      "homeLogoUrl": "https://static.flashscore.com/res/image/data/M1bgmH5k-2FMDfgXh.png",
-      "awayLogoUrl": "https://static.flashscore.com/res/image/data/txC5egle-OYUtp1Wm.png",
-      "homeScore": null,
-      "awayScore": null,
-      "channels": [
-        "sky_sport_uno",
-        "sky_sport_arena",
-        "sky_sport_tennis",
-        "supertennis_plus_1",
-        "supertennis_plus_2",
-        "supertennis_plus_3",
-        "supertennis_plus_4",
-        "supertennis"
-      ]
-    },
-    {
       "id": "diretta_tennis_hrACsly3",
       "title": "Croazia - Kazakistan",
       "sport": "TENNIS",
       "competitionId": "atp",
       "homeTeamId": "espn_diretta_hrACsly3_h",
       "awayTeamId": "espn_diretta_hrACsly3_a",
-      "startTime": "2027-01-01T02:00:00Z",
+      "startTime": "2027-01-01T02:10:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/6PfpiAR0-SbXh23b0.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/A3UDWxgT-zNRN9UBO.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 1,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -2508,13 +2499,38 @@
       "competitionId": "atp",
       "homeTeamId": "espn_diretta_lWd0ciXH_h",
       "awayTeamId": "espn_diretta_lWd0ciXH_a",
-      "startTime": "2027-01-01T02:00:00Z",
+      "startTime": "2027-01-01T02:10:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/MJ9bsA5k-pvjR7s2N.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/6Vq4Nome-IRUQLRO7.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 2,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
+      ]
+    },
+    {
+      "id": "diretta_tennis_rXnbkfCT",
+      "title": "Kokkinis T. - Bronzetti L.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_rXnbkfCT_h",
+      "awayTeamId": "espn_diretta_rXnbkfCT_a",
+      "startTime": "2027-01-01T03:05:00Z",
+      "endTime": null,
+      "status": "FINISHED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/M1bgmH5k-2FMDfgXh.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/txC5egle-OYUtp1Wm.png",
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -2533,13 +2549,13 @@
       "competitionId": "wta",
       "homeTeamId": "espn_diretta_C8zIFYnn_h",
       "awayTeamId": "espn_diretta_C8zIFYnn_a",
-      "startTime": "2027-01-01T03:30:00Z",
+      "startTime": "2027-01-01T04:50:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/MNJeXeT0-pjtuTgw6.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/rR1ZusjT-UNaWeh2O.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -2552,19 +2568,19 @@
       ]
     },
     {
-      "id": "diretta_tennis_hxBNBHbl",
-      "title": "Vekic D./Pavic M. - Kulambayeva Z./Popko D.",
+      "id": "diretta_tennis_06KVEpr1",
+      "title": "Vekic D./Pavic M. - Kulambayeva Z./Shevchenko A.",
       "sport": "TENNIS",
       "competitionId": "atp",
-      "homeTeamId": "espn_diretta_hxBNBHbl_h",
-      "awayTeamId": "espn_diretta_hxBNBHbl_a",
-      "startTime": "2027-01-01T05:00:00Z",
+      "homeTeamId": "espn_diretta_06KVEpr1_h",
+      "awayTeamId": "espn_diretta_06KVEpr1_a",
+      "startTime": "2027-01-01T07:25:00Z",
       "endTime": null,
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "homeLogoUrl": "https://static.flashscore.com/res/image/data/MNJeXeT0-pjtuTgw6.png",
       "awayLogoUrl": "https://static.flashscore.com/res/image/data/pEh1zUjC-StIfzY0L.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 0,
+      "awayScore": 0,
       "channels": [
         "sky_sport_uno",
         "sky_sport_arena",
@@ -3113,6 +3129,31 @@
         "sky_sport_basket",
         "nba_tv_usa",
         "us_nba_league_pass_01_fhd"
+      ]
+    },
+    {
+      "id": "diretta_tennis_hQGZW9p3",
+      "title": "Sramkova R. - Bronzetti L.",
+      "sport": "TENNIS",
+      "competitionId": "wta",
+      "homeTeamId": "espn_diretta_hQGZW9p3_h",
+      "awayTeamId": "espn_diretta_hQGZW9p3_a",
+      "startTime": "2027-01-02T01:30:00Z",
+      "endTime": null,
+      "status": "SCHEDULED",
+      "homeLogoUrl": "https://static.flashscore.com/res/image/data/t8YRvB86-65vlX0C3.png",
+      "awayLogoUrl": "https://static.flashscore.com/res/image/data/txC5egle-OYUtp1Wm.png",
+      "homeScore": null,
+      "awayScore": null,
+      "channels": [
+        "sky_sport_uno",
+        "sky_sport_arena",
+        "sky_sport_tennis",
+        "supertennis_plus_1",
+        "supertennis_plus_2",
+        "supertennis_plus_3",
+        "supertennis_plus_4",
+        "supertennis"
       ]
     },
     {
